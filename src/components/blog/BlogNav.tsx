@@ -1,6 +1,7 @@
 import { Rss } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { localePrefix, useLocale } from '../../lib/locale'
+import { LocaleToggle } from '../Nav'
 
 export function BlogNav() {
   const locale = useLocale()
@@ -48,6 +49,8 @@ export function BlogNav() {
         Blog
       </span>
 
+      <div style={{ justifySelf: 'end', display: 'flex', alignItems: 'center', gap: '8px' }}>
+      <LocaleToggle />
       <a
         href={`${localePrefix(locale)}/blog/rss.xml`}
         target="_blank"
@@ -67,6 +70,7 @@ export function BlogNav() {
       >
         <Rss size={16} strokeWidth={1.75} />
       </a>
+      </div>
     </nav>
   )
 }

@@ -110,14 +110,14 @@ function InProgressState() {
 
   const copy = locale === 'es'
     ? {
-        label: 'Servicios · en preparación',
+        label: 'Servicios · sin publicar',
         title: 'La oferta todavía está en el taller.',
         body: 'Estoy convirtiendo mi trabajo en sistemas de IA y automatización en una oferta pequeña, clara y responsable. Publicaré esta página cuando el alcance, la forma de entrega y los límites estén listos para sostener una conversación honesta.',
         status: ['Alcance en definición', 'Entrega en prueba', 'Casos en documentación'],
         cta: 'Ver lo que construyo',
       }
     : {
-        label: 'Services · in progress',
+        label: 'Services · not published',
         title: 'The offer is still in the workshop.',
         body: 'I am turning my AI systems and automation work into a small, clear, responsible service offer. This page will go live when the scope, delivery model, and boundaries are ready for an honest conversation.',
         status: ['Scope being defined', 'Delivery being tested', 'Proof being documented'],
@@ -147,7 +147,7 @@ function InProgressState() {
       <div className="rounded-3xl border border-white/10 bg-white/[0.025] p-6">
         <div className="mb-6 flex items-center gap-3">
           <span className="h-2 w-2 animate-pulse rounded-full bg-[#22c55e]" />
-          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/35">
+          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/[0.46]">
             build status
           </span>
         </div>
@@ -172,8 +172,8 @@ export function ServicesPage() {
   const description = published
     ? t(slots.intro, locale)
     : locale === 'es'
-      ? 'La oferta de servicios de LuchoLabs está en preparación.'
-      : 'The LuchoLabs service offer is currently in progress.'
+      ? 'La página de servicios de LuchoLabs no está publicada.'
+      : 'The LuchoLabs service page is not published.'
 
   return (
     <>

@@ -1,6 +1,6 @@
 # LuchoLabs.dev — Claude Code Guide
 
-Personal engineering site for Luis Alberto Duarte Cortés.
+Personal engineering site for Luis Alberto Duarte Cortes.
 Stack: Vite 8 + React 19 + TypeScript + Tailwind CSS 4.
 
 ## Quick start

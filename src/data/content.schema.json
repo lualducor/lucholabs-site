@@ -532,7 +532,7 @@
               },
               {
                 "type": "array",
-                "minItems": 4,
+                "minItems": 3,
                 "maxItems": 4,
                 "items": {
                   "$ref": "#/$defs/LocaleString"

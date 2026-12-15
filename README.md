@@ -1,12 +1,12 @@
 # LuchoLabs.dev
 
-Personal engineering site of Luis Alberto Duarte Cortés — freelance AI Systems & Automation Engineer based in Bogotá.
+Personal engineering site of Luis Alberto Duarte Cortes — AI Automation & Technical Operations Engineer based in Bogotá. Actively looking for a full-time remote role in AI automation, or in technical support or operations. Startups that build with AI agents especially. Also: AI assistants for small businesses, and agent setup for small dev teams.
 
 🌐 **Live: [lucholabs.dev](https://lucholabs.dev)**
 
 ## What this site is
 
-A static engineering portfolio plus a build-log blog. Profiles the projects I'm shipping, the systems I've worked on, and the open-source accessibility tooling adopted by SENA Regional Amazonas and Universidad ECCI. The blog covers automation deep-dives, AI systems experiments, and notes on whatever I'm building.
+A static engineering portfolio plus a build-log blog. Profiles the projects I'm shipping, the systems I've worked on, and the live-captioning thesis that SENA Regional Amazonas adopted. The blog covers automation deep-dives, AI systems experiments, and notes on whatever I'm building.
 
 ## Stack
 
@@ -74,4 +74,4 @@ Active. Posts and project entries updated continuously. Source open under MIT.
 
 ## Contact
 
-[lucholabs.dev/#contact](https://lucholabs.dev/#contact) · [LinkedIn](https://www.linkedin.com/in/luis-alberto-duarte-cortes-97748171) · [GitHub](https://github.com/lualducor)
+[lucholabs.dev/#contact](https://lucholabs.dev/#contact) · [LinkedIn](https://www.linkedin.com/in/lualducor) · [GitHub](https://github.com/lualducor)

@@ -31,9 +31,12 @@ export default function IdentityCard({ locale }: IdentityCardProps) {
           {isSpanish ? 'BOGOTÁ · REMOTO · HORARIO EE. UU.' : 'BOGOTÁ · REMOTE · US OVERLAP'}
         </div>
       </div>
+      <a href={identity.cvUrl} download className="bento-btn bento-btn-ghost">
+        {isSpanish ? 'Descargar CV (PDF)' : 'Download CV (PDF)'}
+      </a>
       <div className="bento-status-line">
         <span className="pulse-dot bento-dot" />
-        {isSpanish ? 'LISTO PARA REMOTO' : 'REMOTE READY'}
+        {isSpanish ? 'BUSCANDO ACTIVAMENTE' : 'ACTIVELY LOOKING'}
       </div>
     </aside>
   )

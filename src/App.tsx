@@ -13,6 +13,7 @@ import { LocaleDocAttr } from './lib/locale'
 import { PrintPage } from './pages/placeholders/PrintPage'
 import { NowPage } from './pages/NowPage'
 import { UsesPage } from './pages/UsesPage'
+import { SiteFooter } from './components/SiteFooter'
 import { useRevealObserver } from './hooks/useRevealObserver'
 import './styles/motion.css'
 
@@ -40,6 +41,9 @@ function PageviewTracker() {
 
 export default function App() {
   useRevealObserver()
+  const { pathname } = useLocation()
+  // Home renders the footer inside ContactSection; /print is a standalone document.
+  const showFooter = !/^\/(es\/?)?$/.test(pathname) && !/^\/(es\/)?print\/?$/.test(pathname)
 
   return (
     <div style={{ backgroundColor: '#0a0a0a', color: '#ffffff', minHeight: '100vh' }}>
@@ -74,6 +78,11 @@ export default function App() {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </div>
+      {showFooter && (
+        <div style={{ maxWidth: '1120px', margin: '0 auto', padding: '0 24px 40px' }}>
+          <SiteFooter />
+        </div>
+      )}
     </div>
   )
 }

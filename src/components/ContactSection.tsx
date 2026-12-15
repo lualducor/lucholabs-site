@@ -1,7 +1,8 @@
-import { contact, contactMeta } from '../data/resume'
+import { contact, contactMeta, identity } from '../data/resume'
 import { track } from '../lib/analytics'
 import { getLocaleFromPath, t } from '../lib/locale'
 import { useLocation } from 'react-router-dom'
+import { SiteFooter } from './SiteFooter'
 
 const cardBase = {
   display: 'flex',
@@ -33,7 +34,7 @@ const headlineStyle = {
 
 const bodyStyle = {
   fontSize: '13px',
-  color: 'rgba(255,255,255,0.35)',
+  color: 'rgba(255,255,255,0.46)',
   lineHeight: 1.6,
   margin: 0,
 }
@@ -100,7 +101,7 @@ export default function ContactSection() {
           <div style={cardBase}>
             <p style={labelStyle}>{contactMeta.hireHeadline ? t(contactMeta.hireHeadline, locale) : 'HIRE ME'}</p>
             <p style={headlineStyle}>{t(contactMeta.availability, locale)}</p>
-            <p style={bodyStyle}>{locale === 'es' ? 'Basado en Bogotá, Colombia. Disponible para zonas horarias de EE. UU. y Europa.' : 'Based in Bogotá, Colombia. Available for US & European time zones.'}</p>
+            <p style={bodyStyle}>{locale === 'es' ? 'Basado en Bogotá, Colombia. Disponible para husos horarios de EE. UU. y LATAM.' : 'Based in Bogotá, Colombia. Available for US and LATAM time zones.'}</p>
             <a
               href={hireHref}
               onClick={() => track('cta_click_hire')}
@@ -119,6 +120,43 @@ export default function ContactSection() {
               }}
             >
               {locale === 'es' ? 'Contratar →' : 'Hire →'}
+            </a>
+            <a
+              href={identity.cvUrl}
+              download
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                alignSelf: 'flex-start',
+                marginTop: '14px',
+                fontSize: '12px',
+                fontFamily: 'ui-monospace, monospace',
+                color: 'rgba(255,255,255,0.72)',
+                textDecoration: 'none',
+                padding: '8px 14px',
+                border: '1px solid rgba(255,255,255,0.12)',
+                borderRadius: '999px',
+              }}
+            >
+              {locale === 'es' ? 'Descargar CV (PDF) →' : 'Download CV (PDF) →'}
+            </a>
+            <a
+              href={locale === 'es' ? '/es/services' : '/services'}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                alignSelf: 'flex-start',
+                marginTop: '14px',
+                fontSize: '12px',
+                fontFamily: 'ui-monospace, monospace',
+                color: 'rgba(255,255,255,0.72)',
+                textDecoration: 'none',
+                padding: '8px 14px',
+                border: '1px solid rgba(255,255,255,0.12)',
+                borderRadius: '999px',
+              }}
+            >
+              {locale === 'es' ? 'Asistentes de IA y configuración de agentes →' : 'AI assistants and agent setup →'}
             </a>
           </div>
 
@@ -193,18 +231,7 @@ export default function ContactSection() {
         </div>
       </div>
 
-      <div style={{
-        marginTop: '64px', paddingTop: '24px',
-        borderTop: '1px solid rgba(255,255,255,0.05)',
-        display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-      }}>
-        <span style={{ fontFamily: 'ui-monospace, monospace', fontSize: '12px', color: 'rgba(255,255,255,0.2)' }}>
-          lucholabs.dev
-        </span>
-        <span style={{ fontFamily: 'ui-monospace, monospace', fontSize: '11px', color: 'rgba(255,255,255,0.15)' }}>
-          Bogotá, Colombia
-        </span>
-      </div>
+      <SiteFooter />
 
       <style>{`
         .contact-grid {

@@ -37,6 +37,7 @@ const prerenderedRoutes = new Set([
   '/es/uses',
   '/print',
   '/es/print',
+  ...(contentJson.servicesPage?.published ? ['/services', '/es/services'] : []),
   ...posts.map(post => `/blog/${post.slug}`),
   ...tags.map(tag => `/blog/tag/${encodeURIComponent(tag)}`),
   ...talks.flatMap(talk => [
@@ -48,8 +49,8 @@ const prerenderedRoutes = new Set([
 const { render, profilePageSchema } = await import(resolve(ssrDir, 'entry-server.js'))
 
 const homeMeta = {
-  title: 'Luis Alberto Duarte Cortés — AI Systems & Automation Engineer | lucholabs.dev',
-  description: 'I build AI-powered systems and automation infrastructure. Bogotá · Remote · C1 English.',
+  title: 'Luis Alberto Duarte Cortes — AI Automation & Technical Operations Engineer | lucholabs.dev',
+  description: 'I direct AI agents and verify what they build. Bogotá · Remote · C1 English.',
   canonical: `${SITE_URL}/`,
   ogImage: DEFAULT_OG_IMAGE,
   ogType: 'website',
@@ -57,7 +58,7 @@ const homeMeta = {
 
 const blogIndexMeta = {
   title: 'Blog — LuchoLabs',
-  description: 'Build logs, automation deep-dives, and AI experiments by Luis Alberto Duarte Cortés.',
+  description: 'Build logs, automation deep-dives, and AI experiments by Luis Alberto Duarte Cortes.',
   canonical: `${SITE_URL}/blog`,
   ogImage: DEFAULT_OG_IMAGE,
   ogType: 'website',
@@ -110,9 +111,9 @@ function personSchema(identity) {
       height: 192,
       caption: identity.name,
     },
-    jobTitle: 'AI Systems & Automation Engineer',
+    jobTitle: 'AI Automation & Technical Operations Engineer',
     description:
-      'Freelance automation engineer building AI-powered systems and integration infrastructure. Based in Bogotá, available remote for US & European time zones.',
+      'Delivers software by directing AI coding agents and verifying what they build. Based in Bogotá, remote across US and LATAM time zones.',
     sameAs,
   }
 }
@@ -125,7 +126,7 @@ function webSiteSchema() {
     name: 'LuchoLabs',
     url: SITE_URL,
     description:
-      'Personal engineering site of Luis Alberto Duarte Cortés — automation, AI systems, and build logs.',
+      'Personal engineering site of Luis Alberto Duarte Cortes — AI automation, technical operations, and build logs.',
     author: { '@id': PERSON_ID },
   }
 }
@@ -337,39 +338,43 @@ function injectAppHtml(html, appHtml) {
 }
 
 const NOSCRIPT_EN = `    <noscript>
-      <h1>Luis Alberto Duarte Cortés — AI Systems &amp; Automation Engineer</h1>
-      <p>I build AI-powered systems and automation infrastructure. Bogotá · Remote · C1 English (IELTS 7.0).</p>
+      <h1>Luis Alberto Duarte Cortes — AI Automation &amp; Technical Operations Engineer</h1>
+      <p>I direct AI agents and verify what they build. Bogotá · Remote · C1 English (IELTS 7.0).</p>
       <h2>Projects</h2>
       <ul>
-        <li><strong>Boveda</strong> — Personal finance dashboard for Colombian bank accounts (Python, FastAPI, SQLite, React)</li>
-        <li><strong>Anti-Phishing Shield</strong> — Open source phishing protection tool for elderly users</li>
-        <li><strong>SUPERFARM</strong> — Open agricultural intelligence infrastructure for modular farm agents</li>
+        <li><strong>cameIAndo</strong> — Job search for Colombia: reads employer career pages and writes one filtered list a day (building now, until January 2027)</li>
+        <li><strong>WhatsApp assistant for reserves and lodges</strong> — Built and sold to Reserva Natural Fute, a bird reserve; paused until January 2027</li>
+        <li><strong>SUPERFARM</strong> — Research note: a shared context that farm agents reason over. No code.</li>
       </ul>
       <h2>Experience</h2>
       <ul>
-        <li>Freelance Automation Engineer — Apr 2024–Present</li>
-        <li>QA Tester, Funktronic Labs (Remote) — 2024</li>
+        <li>Co-founder &amp; CTO, Mirai Super Intelligence (Remote) — Aug–Dec 2026</li>
+        <li>Founder, AI Automation Engineer, LuchoLabs (Bogotá, Remote) — Jan 2025–Present</li>
+        <li>Quality Assurance Specialist (contract), Funktronic Labs (Los Angeles, USA, Remote) — Jan–Dec 2024</li>
+        <li>Technical Support Professional, Spooky House (Bogotá) — Jan 2020–Dec 2022</li>
       </ul>
       <h2>Contact</h2>
-      <p>Email: lualducor@gmail.com | LinkedIn: linkedin.com/in/luis-alberto-duarte-cortes-97748171 | GitHub: github.com/lualducor</p>
+      <p>Email: lualducor@gmail.com | LinkedIn: linkedin.com/in/lualducor | GitHub: github.com/lualducor</p>
     </noscript>`
 
 const NOSCRIPT_ES = `    <noscript>
-      <h1>Luis Alberto Duarte Cortés — Ingeniero de Sistemas IA y Automatización</h1>
-      <p>Construyo sistemas con IA e infraestructura de automatización. Bogotá · Remoto · Inglés C1 (IELTS 7.0).</p>
+      <h1>Luis Alberto Duarte Cortes — Ingeniero de automatización con IA y operaciones técnicas</h1>
+      <p>Dirijo agentes de IA y verifico lo que construyen. Bogotá · Remoto · Inglés C1 (IELTS 7.0).</p>
       <h2>Proyectos</h2>
       <ul>
-        <li><strong>Boveda</strong> — Panel de finanzas personales para cuentas bancarias colombianas (Python, FastAPI, SQLite, React)</li>
-        <li><strong>Anti-Phishing Shield</strong> — Herramienta open source de protección contra phishing para adultos mayores</li>
-        <li><strong>SUPERFARM</strong> — Infraestructura abierta de inteligencia agrícola para agentes de finca modulares</li>
+        <li><strong>cameIAndo</strong> — Búsqueda de empleo para Colombia: lee los portales de empleo de las empresas y escribe una lista filtrada al día (en construcción, hasta enero de 2027)</li>
+        <li><strong>Asistente de WhatsApp para reservas y hospedajes</strong> — Construido y vendido a la Reserva Natural Fute, una reserva de aves; en pausa hasta enero de 2027</li>
+        <li><strong>SUPERFARM</strong> — Nota de investigación: un contexto compartido sobre el que razonan agentes agrícolas. Sin código.</li>
       </ul>
       <h2>Experiencia</h2>
       <ul>
-        <li>Ingeniero de Automatización Freelance — abr 2024–Presente</li>
-        <li>QA Tester, Funktronic Labs (Remoto) — 2024</li>
+        <li>Cofundador y CTO, Mirai Super Intelligence (Remoto) — ago–dic 2026</li>
+        <li>Fundador, ingeniero de automatización con IA, LuchoLabs (Bogotá, Remoto) — ene 2025–presente</li>
+        <li>Especialista en aseguramiento de calidad (contrato), Funktronic Labs (Los Ángeles, EE. UU., Remoto) — ene–dic 2024</li>
+        <li>Profesional de soporte técnico, Spooky House (Bogotá) — ene 2020–dic 2022</li>
       </ul>
       <h2>Contacto</h2>
-      <p>Correo: lualducor@gmail.com | LinkedIn: linkedin.com/in/luis-alberto-duarte-cortes-97748171 | GitHub: github.com/lualducor</p>
+      <p>Correo: lualducor@gmail.com | LinkedIn: linkedin.com/in/lualducor | GitHub: github.com/lualducor</p>
     </noscript>`
 
 function applyLocale(html, url) {
@@ -407,8 +412,8 @@ renderRoute('/blog', resolve(distDir, 'blog', 'index.html'), blogIndexMeta)
 
 renderRoute('/es/', resolve(distDir, 'es', 'index.html'), {
   ...homeMeta,
-  title: 'Luis Alberto Duarte Cortés — Ingeniero de Sistemas de IA y Automatización | lucholabs.dev',
-  description: 'Construyo sistemas impulsados por IA e infraestructura de automatización. Bogotá · Remoto · Inglés C1.',
+  title: 'Luis Alberto Duarte Cortes — Ingeniero de automatización con IA y operaciones técnicas | lucholabs.dev',
+  description: 'Dirijo agentes de IA y verifico lo que construyen. Bogotá · Remoto · Inglés C1.',
   canonical: `${SITE_URL}/es/`,
 }, [
   personSchema(contentJson.identity),
@@ -420,7 +425,7 @@ renderRoute('/es/', resolve(distDir, 'es', 'index.html'), {
 renderRoute('/es/blog', resolve(distDir, 'es', 'blog', 'index.html'), {
   ...blogIndexMeta,
   title: 'Blog — LuchoLabs (ES)',
-  description: 'Bitácoras de construcción, automatización a fondo y experimentos de IA por Luis Alberto Duarte Cortés.',
+  description: 'Bitácoras de construcción, automatización a fondo y experimentos de IA por Luis Alberto Duarte Cortes.',
   canonical: `${SITE_URL}/es/blog`,
 })
 
@@ -523,16 +528,16 @@ for (const locale of ['en', 'es']) {
     ogType: 'profile',
   })
 
-  // Unpublished scaffolds: prerendered for parity but noindexed and kept out
-  // of prerenderedRoutes so they never emit hreflang or sitemap entries.
+  // A scaffold with published !== true is prerendered for parity but noindexed
+  // and kept out of prerenderedRoutes, so it emits no hreflang or sitemap entry.
   const servicesPublished = contentJson.servicesPage?.published === true
   const caseStudiesPublished = contentJson.caseStudiesPage?.published === true
 
   renderRoute(`${prefix}/services`, resolve(distDir, ...(locale === 'es' ? ['es'] : []), 'services', 'index.html'), {
     title: locale === 'es' ? 'Servicios — LuchoLabs' : 'Services — LuchoLabs',
     description: locale === 'es'
-      ? 'Servicios de automatización e IA — en preparación.'
-      : 'Automation and AI services — in the works.',
+      ? 'Un asistente de WhatsApp para reservas, hospedajes y operadores, y agentes de programación con IA configurados para equipos de desarrollo pequeños. Precio a convenir.'
+      : 'A WhatsApp assistant for reserves, lodges and tour operators, and AI coding agents set up for small dev teams. Price on request.',
     canonical: `${SITE_URL}${prefix}/services`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: 'website',
