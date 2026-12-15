@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { useLocale } from '../lib/locale'
+import { localePrefix, useLocale } from '../lib/locale'
+import { LocaleToggle } from './Nav'
 
 // Mirrors BlogNav layout/styling. Same chrome, different label.
 export function TalkNav() {
@@ -22,7 +23,7 @@ export function TalkNav() {
       }}
     >
       <Link
-        to="/"
+        to={localePrefix(locale) || '/'}
         style={{
           justifySelf: 'start',
           color: '#ffffff',
@@ -48,9 +49,11 @@ export function TalkNav() {
         {locale === 'es' ? 'Charla' : 'Talk'}
       </span>
 
+      <div style={{ justifySelf: 'end', display: 'flex', alignItems: 'center', gap: '8px' }}>
+      <LocaleToggle />
       <Link
-        to="/"
-        aria-label="Back to home"
+        to={localePrefix(locale) || '/'}
+        aria-label={locale === 'es' ? 'Volver al inicio' : 'Back to home'}
         style={{
           justifySelf: 'end',
           display: 'inline-flex',
@@ -65,8 +68,9 @@ export function TalkNav() {
           fontSize: '12px',
         }}
       >
-        ← Home
+        {locale === 'es' ? '← Inicio' : '← Home'}
       </Link>
+      </div>
     </nav>
   )
 }

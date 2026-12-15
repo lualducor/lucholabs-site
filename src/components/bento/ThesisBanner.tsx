@@ -35,7 +35,7 @@ export default function ThesisBanner() {
         {thesis.stack.map(tag => (
           <span key={tag} translate="no" style={{
             fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-            color: 'rgba(255,255,255,0.35)',
+            color: 'rgba(255,255,255,0.46)',
             border: '1px solid rgba(255,255,255,0.08)',
             borderRadius: '999px', padding: '3px 10px',
             whiteSpace: 'nowrap',

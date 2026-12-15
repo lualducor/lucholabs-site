@@ -32,7 +32,7 @@ const items = posts.map(post => `
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>LuchoLabs — Luis Alberto Duarte Cortés</title>
+    <title>LuchoLabs — Luis Alberto Duarte Cortes</title>
     <link>${SITE_URL}/blog</link>
     <description>Build logs, automation deep-dives, and AI experiments.</description>
     <language>en-us</language>

@@ -1,10 +1,13 @@
 import { Link } from 'react-router-dom'
 import { localePrefix, useLocale } from '../lib/locale'
+import Nav from '../components/Nav'
 
 export function NotFoundPage() {
   const locale = useLocale()
 
   return (
+    <>
+    <Nav />
     <main
       style={{
         minHeight: '100vh',
@@ -20,7 +23,7 @@ export function NotFoundPage() {
         <Link
           to={localePrefix(locale) || '/'}
           style={{
-            color: 'rgba(134,239,172,0.92)',
+            color: '#22c55e',
             textDecoration: 'none',
             fontFamily: 'ui-monospace, monospace',
             fontSize: '12px',
@@ -30,5 +33,6 @@ export function NotFoundPage() {
         </Link>
       </div>
     </main>
+    </>
   )
 }

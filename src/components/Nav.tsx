@@ -16,14 +16,45 @@ function getEnRoute(pathname: string): string {
   return englishPath === '' ? '/' : englishPath
 }
 
+// EN/ES switch shared by Nav, BlogNav and TalkNav.
+export function LocaleToggle() {
+  const { pathname } = useLocation()
+  const isSpanishRoute = pathname === '/es' || pathname.startsWith('/es/')
+  const localeToggleLabel = isSpanishRoute ? 'EN' : 'ES'
+  const localeToggleRoute = isSpanishRoute ? getEnRoute(pathname) : getEsRoute(pathname)
+
+  return (
+    <Link
+      viewTransition
+      to={localeToggleRoute}
+      style={{
+        justifySelf: 'end',
+        minHeight: '44px',
+        minWidth: '44px',
+        display: 'inline-flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        fontSize: '12px',
+        lineHeight: '18px',
+        fontFamily: 'ui-monospace, monospace',
+        color: 'rgba(255,255,255,0.68)',
+        padding: '8px 12px',
+        border: '1px solid rgba(255,255,255,0.08)',
+        borderRadius: '999px',
+        textDecoration: 'none',
+      }}
+    >
+      {localeToggleLabel}
+    </Link>
+  )
+}
+
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const { pathname } = useLocation()
   const locale = useLocale()
   const isSpanishRoute = pathname === '/es' || pathname.startsWith('/es/')
   const homeRoute = isSpanishRoute ? '/es/' : '/'
-  const localeToggleLabel = isSpanishRoute ? 'EN' : 'ES'
-  const localeToggleRoute = isSpanishRoute ? getEnRoute(pathname) : getEsRoute(pathname)
   const showAnchorSubnav = pathname === '/' || pathname === '/es/'
   const navChromeColor = scrolled ? 'rgba(10, 10, 10, 0.85)' : 'transparent'
   const navBorderColor = scrolled ? '1px solid rgba(255,255,255,0.05)' : '1px solid transparent'
@@ -104,28 +135,7 @@ export default function Nav() {
             lucholabs.dev
           </Link>
 
-          <Link
-            viewTransition
-            to={localeToggleRoute}
-            style={{
-              justifySelf: 'end',
-              minHeight: '44px',
-              minWidth: '44px',
-              display: 'inline-flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              fontSize: '12px',
-              lineHeight: '18px',
-              fontFamily: 'ui-monospace, monospace',
-              color: 'rgba(255,255,255,0.68)',
-              padding: '8px 12px',
-              border: '1px solid rgba(255,255,255,0.08)',
-              borderRadius: '999px',
-              textDecoration: 'none',
-            }}
-          >
-            {localeToggleLabel}
-          </Link>
+          <LocaleToggle />
         </div>
 
         {/* Single row, horizontal scroll on narrow screens — must never wrap (w4 audit #2).

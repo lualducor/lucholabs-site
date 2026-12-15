@@ -76,7 +76,7 @@ export function NowPage() {
             <p className="mt-7 text-lg leading-8 text-white/55">
               {description}
             </p>
-            <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/35">
+            <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/[0.46]">
               {copy.updated} · {nowContent.updated}
             </p>
           </header>
@@ -105,12 +105,13 @@ export function NowPage() {
               </ul>
             </section>
 
+            {nowContent.next.length > 0 && (
             <section
               aria-labelledby="now-next"
               className="rounded-3xl border border-white/10 bg-white/[0.025] p-7"
             >
               <h2
-                className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/35"
+                className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/[0.46]"
                 data-reveal
                 id="now-next"
               >
@@ -127,6 +128,7 @@ export function NowPage() {
                 ))}
               </ul>
             </section>
+            )}
           </div>
 
           <nav aria-label={locale === 'es' ? 'Más de LuchoLabs' : 'More from LuchoLabs'} className="flex flex-wrap gap-3">

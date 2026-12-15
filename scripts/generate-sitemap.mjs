@@ -34,7 +34,8 @@ const routes = [
   { url: '/es/uses', lastmod: siteLastmod },
   { url: '/print', lastmod: siteLastmod },
   { url: '/es/print', lastmod: siteLastmod },
-  // /services and /case-studies stay out until their content.json published flag flips (they prerender noindexed).
+  ...(contentJson.servicesPage?.published ? [{ url: '/services', lastmod: siteLastmod }, { url: '/es/services', lastmod: siteLastmod }] : []),
+  // /case-studies stays out until its content.json published flag flips (it prerenders noindexed).
   { url: '/lab', lastmod: siteLastmod },
   { url: '/es/lab', lastmod: siteLastmod },
   ...(contentJson.talks ?? []).flatMap(talk => ([

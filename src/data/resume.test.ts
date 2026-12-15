@@ -54,7 +54,7 @@ describe('identity', () => {
       url: '/photo.jpg',
       width: 192,
       height: 192,
-      caption: 'Luis Alberto Duarte Cortés',
+      caption: 'Luis Alberto Duarte Cortes',
     })
   })
 })
@@ -138,22 +138,24 @@ describe('projects — derived collections', () => {
     expect(activeProjects).toHaveLength(3)
     expect(activeProjects.every(project => !project.isKilled && !project.isArchived)).toBe(true)
     expect(activeProjects.map(project => project.name)).toEqual([
-      'Boveda',
-      'Anti-Phishing Shield',
+      'cameIAndo',
+      'WhatsApp AI · Reserva Natural Fute',
       'SUPERFARM',
     ])
   })
 
-  it('killedProjects returns haycorte and klipper-copilot', () => {
-    expect(killedProjects).toHaveLength(2)
+  it('killedProjects returns mirai, boveda, haycorte and klipper-copilot', () => {
+    expect(killedProjects).toHaveLength(4)
     expect(killedProjects.map(project => project.slug)).toEqual([
+      'mirai',
+      'boveda',
       'haycorte',
       'klipper-copilot',
     ])
   })
 
-  it('headlineProject is boveda', () => {
-    expect(headlineProject?.slug).toBe('boveda')
+  it('headlineProject is cameiando', () => {
+    expect(headlineProject?.slug).toBe('cameiando')
   })
 })
 

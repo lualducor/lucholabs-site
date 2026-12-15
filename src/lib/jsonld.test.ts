@@ -39,7 +39,7 @@ describe('profilePageSchema', () => {
   it('returns a ProfilePage pointing to the Person schema with dateModified fallback', () => {
     const schema = profilePageSchema(
       {
-        name: 'Luis Alberto Duarte Cortés',
+        name: 'Luis Alberto Duarte Cortes',
         title: 'Title',
         subtitle: 'Subtitle',
         cvUrl: '/cv.pdf',
@@ -48,7 +48,7 @@ describe('profilePageSchema', () => {
           url: '/photo.jpg',
           width: 192,
           height: 192,
-          caption: 'Luis Alberto Duarte Cortés',
+          caption: 'Luis Alberto Duarte Cortes',
         },
         subMark: '',
         latamLine: '',
@@ -64,7 +64,7 @@ describe('profilePageSchema', () => {
     })
     expect(profilePageSchema(
       {
-        name: 'Luis Alberto Duarte Cortés',
+        name: 'Luis Alberto Duarte Cortes',
         title: 'Title',
         subtitle: 'Subtitle',
         cvUrl: '/cv.pdf',
@@ -73,7 +73,7 @@ describe('profilePageSchema', () => {
           url: '/photo.jpg',
           width: 192,
           height: 192,
-          caption: 'Luis Alberto Duarte Cortés',
+          caption: 'Luis Alberto Duarte Cortes',
         },
         subMark: '',
         latamLine: '',

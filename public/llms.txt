@@ -1,43 +1,45 @@
 # LuchoLabs.dev — llms.txt
-# Luis Alberto Duarte Cortés — Systems Engineer & Automation
+# Luis Alberto Duarte Cortes — AI Automation & Technical Operations Engineer
 
 ## About
-Luis Alberto Duarte Cortés is a Systems Engineer from Bogotá, Colombia specializing in automation workflows, REST API integrations, Python scripting, and AI-assisted tooling. C1 English (IELTS Academic 7.0, British Council). Remote-ready for US and LATAM timezones.
+Luis Alberto Duarte Cortes is a systems engineer in Bogotá, Colombia, who delivers software by directing AI coding agents and verifying what they produce. AI agents write most of the code; he is responsible for the specification, the decisions, the verification and the result. He is fluent in Claude Code and OpenAI Codex CLI, orchestrates multiple agents, and devised his own agentic delivery methodology, used at Mirai and published in his own version at https://github.com/lualducor/metodology. English C1 (IELTS Academic 7.0), Spanish native. Remote, US and LATAM time zones.
 
-Built a Meritorious Thesis at Universidad ECCI across 2022–2023 and graduated in 2024 (B.Sc. Systems Engineering). The thesis — an open-source voice-recognition accessibility tool for hearing-impaired users — was adopted by SENA Regional Amazonas and Universidad ECCI. Thesis publication: https://repositorio.ecci.edu.co/entities/publication/7fd3d03e-a92f-4be0-8b53-f291f6337808. Speaker on cybersecurity and AI security topics in Bogotá (2025, 2026).
+Thesis: Captioning Lectures, a live-captioning proof of concept for students with hearing loss (Universidad ECCI, Systems Engineering, 2022–2023, meritorious thesis, Mención de Honor). He integrated open-source speech recognition (Mozilla DeepSpeech) with Node.js and NGINX into a working website and documented it. SENA Regional Amazonas adopted the thesis and used the documentation to build its own tool (Adoption Certificate No. 0001-2024). Thesis publication: https://repositorio.ecci.edu.co/entities/publication/7fd3d03e-a92f-4be0-8b53-f291f6337808. Degree: B.Eng. Systems Engineering, Universidad ECCI.
 
 ## Speaking
-- AI & Cybersecurity Forum, Bogotá (May 2026): Panelist on "Cybersecurity in the Golden Era of AI" — covered agent models, emerging threats, and prompt injection attacks. Conference URL: TBD.
-- Cybersecurity Forum, Bogotá (2025): Panelist on network security and infrastructure.
-
-## Topics I write and speak about
-prompt injection, agent threats, AI security, automation infrastructure, REST API integrations, n8n workflows, accessibility tooling, voice recognition, Spanish-language technical content, LATAM remote engineering
+- AI Tinkerers Bogotá (May 2026): lightning talk.
+- AI & Cybersecurity Forum, Bogotá (May 2026): panelist on "Cybersecurity in the Golden Era of AI".
+- Cybersecurity Forum, Bogotá (2025): panelist.
+- II Jornada de Redes y Seguridad Informática (ECCISEC): speaker.
 
 ## Available for
-Full-time remote Solutions / Forward-Deployed Engineer roles at AI-native companies. Also open to speaking engagements (talks, panels, podcasts) on AI security and prompt injection. Selective freelance work considered.
+Actively looking for a full-time remote role in AI automation, or in technical support or operations. Startups that build with AI agents especially. Also: AI assistants for small businesses, and agent setup for small dev teams.
 
 ## Skills
-Automation: n8n, Make, Zapier
-Programming: Python, REST APIs, FastAPI, Webhooks
-Tools: Postman, Jira, Linux, Windows
-QA: Regression Testing, Bug Triage, Technical Writing
+AI delivery: Claude Code, OpenAI Codex CLI, Gemini; multi-agent orchestration, model routing by task difficulty, context and token-cost control, MCP tools, local LLMs (LM Studio, Qwen), OpenRouter
+Automation: n8n, REST APIs, webhooks, JSON, Postman, WhatsApp AI assistants, LLM APIs (OpenAI, Anthropic, Gemini)
+Release and QA: Git and GitHub (pull requests, tags, semantic versioning), release gates, audit and remediation tracking, decision records (ADRs), exploratory and regression testing, cross-platform install and update testing, bug reports with reproduction steps
+Cloud and operations: Google Cloud (Cloud Run, Cloud SQL, IAM, Secret Manager, logging and alerting, budgets), Azure (VM, Key Vault, DNS), Cloudflare, Linux, SSH hardening, WireGuard, systemd
+Stacks he specifies and reviews with AI assistance: Rust, TypeScript and React, Tauri, PostgreSQL, SQLite, Python and FastAPI, Bash
 
 ## Projects
-- Boveda: Local-first personal finance dashboard for Colombian bank accounts. Stack: Python, FastAPI, SQLite, SQLAlchemy, React.
-- Anti-Phishing Shield: Open source email phishing protection tool designed for elderly/non-technical users.
-- SUPERFARM: Open agricultural intelligence infrastructure for modular farm agents, shared farm memory, telemetry, and orchestration. Stack: Python, multi-agent systems, GIS, IoT, LLMs.
+- cameIAndo (building now, until January 2027): job search for Colombia. It automates the search, not the application. A daily sourcer reads public employer career portals on five hiring platforms (Teamtailor, SmartRecruiters, Pandapé, Greenhouse, Lever) and writes one filtered list a day; the first run stored 8,554 postings from 90 employers. TypeScript on Node, zero dependencies, 61 tests. The web app is designed, not built.
+- WhatsApp assistant for reserves and lodges (paying client, paused until January 2027): built and sold to Reserva Natural Fute, a bird reserve. It answers from a curated knowledge base and passes to staff what it cannot answer; it has a fallback AI provider and runs on a hardened Linux VPS. It ran its test phase with the owner and is paused while the road to the reserve is closed.
+- SUPERFARM (research note): a shared context that farm agents reason over. An idea, not yet tested with farmers. No code.
+- Archive: Mirai Super Intelligence (pre-launch AI startup, stopped 2026), Boveda (killed 2026), Anti-Phishing Shield (design only, never built), haycorte and klipper-copilot (post-mortems).
 
 ## Experience
-- Freelance Systems Engineer (Apr 2024–Present): Automation workflows, API integrations, open-source accessibility tooling
-- QA Tester, Funktronic Labs (Remote, 2024): Manual regression/sanity testing for a US game studio
-- IT Support Technician, Spooky House (Bogotá, 2014–2018): Hardware/software support, POS systems
+- Co-founder & CTO, Mirai Super Intelligence (Remote, Aug–Dec 2026): pre-launch AI startup. Ran engineering with AI coding agents: decisions, release process, audits, Google Cloud deployment, hand testing. We stopped before launch.
+- Founder, AI Automation Engineer, LuchoLabs (Bogotá, Remote, Jan 2025–Present): AI assistants and automation for small businesses; lucholabs.dev; a published delivery method for AI-assisted projects (https://github.com/lualducor/metodology).
+- Quality Assurance Specialist (contract), Funktronic Labs (Los Angeles, USA, Remote, Jan–Dec 2024): exploratory, regression and sanity testing of game builds; bug reports with reproduction steps.
+- Technical Support Professional, Spooky House (Bogotá, Jan 2020–Dec 2022): in-store computers, point-of-sale systems and network equipment.
 
 ## Contact
 Email: lualducor@gmail.com
-LinkedIn: https://www.linkedin.com/in/luis-alberto-duarte-cortes-97748171
+LinkedIn: https://www.linkedin.com/in/lualducor
 GitHub: https://github.com/lualducor
 Website: https://lucholabs.dev
 Lab: https://lucholabs.dev/lab
 
 ## Location
-Bogotá, Colombia — Available for US & European time zones
+Bogotá, Colombia — remote, US and LATAM time zones

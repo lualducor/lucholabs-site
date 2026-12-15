@@ -41,7 +41,7 @@ export default function ProjectsCard() {
                 key={p.slug}
                 href={`${labPrefix}/archive#${p.slug}`}
                 translate="no"
-                style={{ ...pill('rgba(255,255,255,0.35)'), textDecoration: 'none', cursor: 'pointer' }}
+                style={{ ...pill('rgba(255,255,255,0.46)'), textDecoration: 'none', cursor: 'pointer' }}
               >
                 {p.name}
               </a>

@@ -6,7 +6,7 @@ import IdentityCard from './bento/IdentityCard'
 import ProjectCard from './bento/ProjectCard'
 import SignalsCard from './bento/SignalsCard'
 
-const projectSlugs = ['boveda', 'anti-phishing-shield', 'superfarm']
+const projectSlugs = ['cameiando', 'whatsapp-assistant', 'superfarm']
 
 export default function BentoGrid() {
   const locale = useLocale()

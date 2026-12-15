@@ -76,9 +76,9 @@ export function personSchema() {
       ...image,
       url: toAbsoluteUrl(image.url),
     },
-    jobTitle: 'AI Systems & Automation Engineer',
+    jobTitle: 'AI Automation & Technical Operations Engineer',
     description:
-      'Freelance automation engineer building AI-powered systems and integration infrastructure. Based in Bogotá, available remote for US & European time zones.',
+      'Delivers software by directing AI coding agents and verifying what they build. Based in Bogotá, remote across US and LATAM time zones.',
     sameAs,
   }
 }
@@ -91,7 +91,7 @@ export function webSiteSchema() {
     name: 'LuchoLabs',
     url: SITE_URL,
     description:
-      'Personal engineering site of Luis Alberto Duarte Cortés — automation, AI systems, and build logs.',
+      'Personal engineering site of Luis Alberto Duarte Cortes — AI automation, technical operations, and build logs.',
     author: { '@id': PERSON_ID },
   }
 }

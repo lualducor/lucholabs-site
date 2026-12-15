@@ -72,7 +72,7 @@ export default function ManifestoTeaserSection({ manifesto }: ManifestoTeaserSec
 
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
         {citedProjects.map(projectName => (
-          <span key={projectName} translate="no" style={pill('rgba(255,255,255,0.35)')}>
+          <span key={projectName} translate="no" style={pill('rgba(255,255,255,0.46)')}>
             {projectName}
           </span>
         ))}

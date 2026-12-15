@@ -21,14 +21,14 @@ export function AuthorCard() {
       <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
         <img
           src="/photo.jpg"
-          alt="Luis Alberto Duarte Cortés"
+          alt="Luis Alberto Duarte Cortes"
           width={40}
           height={40}
           style={{ borderRadius: '50%', objectFit: 'cover', flexShrink: 0 }}
         />
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ color: 'rgba(255,255,255,0.92)', fontWeight: 600, fontSize: '0.9rem' }}>
-            Luis Alberto Duarte Cortés
+            Luis Alberto Duarte Cortes
           </div>
           <div style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.8rem', marginTop: '2px' }}>
             {labels.role}

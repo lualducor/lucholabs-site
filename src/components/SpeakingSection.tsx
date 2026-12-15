@@ -95,7 +95,7 @@ export default function SpeakingSection() {
                   </p>
                   <p style={{
                     fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-                    color: 'rgba(255,255,255,0.35)', margin: 0,
+                    color: 'rgba(255,255,255,0.46)', margin: 0,
                   }}>
                     {talk.location} · {talk.date}
                   </p>

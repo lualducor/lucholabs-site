@@ -1,39 +1,39 @@
 {
   "$schema": "./content.schema.json",
   "meta": {
-    "lastUpdated": "2026-05-16",
+    "lastUpdated": "2026-12-15",
     "version": 2,
     "note": "Canonical source of truth for both CV (lucholabs.dev) and Lab (lucholabs.dev/lab). Edit this file; resume.ts and THELAB consume it."
   },
   "identity": {
-    "name": "Luis Alberto Duarte Cortés",
+    "name": "Luis Alberto Duarte Cortes",
     "title": {
-      "en": "I build accessibility and trust infrastructure for Spanish-speaking users.",
-      "es": "Construyo infraestructura de accesibilidad y confianza para usuarios hispanohablantes."
+      "en": "I direct AI agents and verify what they build.",
+      "es": "Dirijo agentes de IA y verifico lo que construyen."
     },
     "roleLine": {
-      "en": "Systems engineer · AI security panelist · Local-first builder",
-      "es": "Ingeniero de sistemas · Panelista en seguridad de IA · Constructor local-first"
+      "en": "AI Automation & Technical Operations Engineer",
+      "es": "Ingeniero de automatización con IA y operaciones técnicas"
     },
     "subtitle": {
       "en": "Bogotá · Remote · C1 English",
       "es": "Bogotá · Remoto · Inglés C1"
     },
-    "cvUrl": "/#experience",
+    "cvUrl": "/Luis_Duarte_CV.pdf",
     "photo": "/photo.jpg",
     "image": {
       "url": "/photo.jpg",
       "width": 192,
       "height": 192,
-      "caption": "Luis Alberto Duarte Cortés"
+      "caption": "Luis Alberto Duarte Cortes"
     },
     "subMark": {
-      "en": "forward-deployed engineering",
-      "es": "ingeniería forward-deployed"
+      "en": "AI Automation & Technical Operations Engineer",
+      "es": "Ingeniero de automatización con IA y operaciones técnicas"
     },
     "latamLine": {
-      "en": "Forward-deployed engineer — LATAM native, US time-zone overlap",
-      "es": "Ingeniero forward-deployed — nativo de LATAM, con solapamiento horario con EE. UU."
+      "en": "AI Automation & Technical Operations Engineer — Bogotá, remote, US and LATAM time zones",
+      "es": "Ingeniero de automatización con IA y operaciones técnicas — Bogotá, remoto, husos horarios de EE. UU. y LATAM"
     }
   },
   "stats": [
@@ -51,12 +51,12 @@
     },
     {
       "label": {
-        "en": "Remote Ready",
-        "es": "Listo para trabajo remoto"
+        "en": "Actively looking",
+        "es": "Buscando activamente"
       },
       "sub": {
-        "en": "US & LATAM Timezones · Full Time",
-        "es": "Husos horarios de EE. UU. y LATAM · Tiempo completo"
+        "en": "Remote · full time · startups especially",
+        "es": "Remoto · tiempo completo · sobre todo startups"
       },
       "subColor": "rgba(255,255,255,0.4)",
       "category": {
@@ -67,31 +67,32 @@
     }
   ],
   "currentlyBuilding": [
-    "Boveda",
-    "Anti-Phishing Shield",
-    "SUPERFARM"
+    "cameIAndo (building now, until January 2027)",
+    "WhatsApp assistant (paused until January 2027)"
   ],
   "bentExperience": [
     {
-      "company": "Funktronic Labs",
-      "role": "QA Tester",
-      "period": "Remote · 2024"
+      "company": "Mirai Super Intelligence",
+      "role": "Co-founder & CTO",
+      "period": "Remote · 2026"
     }
   ],
   "skills": {
     "core": [
-      "Python",
-      "FastAPI",
+      "Claude Code",
+      "OpenAI Codex CLI",
+      "Gemini",
+      "MCP tools",
       "n8n",
-      "REST APIs",
-      "Linux"
+      "REST APIs"
     ],
     "tooling": [
-      "PostgreSQL",
-      "SQLAlchemy",
-      "Webhooks",
+      "Git & GitHub",
+      "Google Cloud",
+      "Linux",
       "Postman",
-      "Make"
+      "Webhooks",
+      "LLM APIs"
     ]
   },
   "thesis": {
@@ -100,27 +101,25 @@
       "es": "Tesis meritoria"
     },
     "subtitle": {
-      "en": "Open-Source Live Captioning System for Hearing-Impaired Students",
-      "es": "Sistema de subtitulado de código abierto para estudiantes con discapacidad auditiva"
+      "en": "Captioning Lectures: a live-captioning proof of concept for students with hearing loss",
+      "es": "Subtitulando clases: una prueba de concepto de subtitulado en vivo para estudiantes con pérdida auditiva"
     },
-    "institution": "Universidad ECCI — B.Sc. Systems Engineering · Thesis work: 2022–2023 · Graduated 2024",
+    "institution": "Universidad ECCI — B.Eng. Systems Engineering · Thesis, 2022–2023",
     "status": {
-      "en": "Meritorious · In Use",
-      "es": "Meritoria · Actualmente en uso"
+      "en": "Meritorious",
+      "es": "Meritoria"
     },
     "adoptedBy": [
-      "SENA Regional Amazonas",
-      "Universidad ECCI"
+      "SENA Regional Amazonas"
     ],
     "stack": [
-      "Node.js",
       "Mozilla DeepSpeech",
-      "NGINX",
-      "Custom Dictionary Engine"
+      "Node.js",
+      "NGINX"
     ],
     "impact": {
-      "en": "Built across 2022–2023 after a hearing-impaired classmate had no way to follow lectures in real time. The system generates live subtitles from the teacher's voice directly to the student's screen and stores a full transcript for later review. Completed before the 2024 graduation and awarded a Meritorious distinction. Adopted by two Colombian academic institutions. Zero licensing cost. Deployable by any institution on open source software alone.",
-      "es": "Construido entre 2022 y 2023 después de que una compañera con discapacidad auditiva no tuviera forma de seguir las clases en tiempo real. El sistema genera subtítulos en vivo a partir de la voz del docente directamente en la pantalla del estudiante y guarda una transcripción completa para revisión posterior. Se completó antes del grado de 2024 y recibió distinción meritoria. Fue adoptado por dos instituciones académicas colombianas. Costo de licenciamiento cero. Desplegable por cualquier institución usando únicamente software de código abierto."
+      "en": "Built after a hearing-impaired classmate had no way to follow lectures in real time. I integrated open-source speech recognition (Mozilla DeepSpeech) with Node.js and NGINX into a working website and documented it. Awarded a meritorious thesis (Mención de Honor). SENA Regional Amazonas adopted the thesis and used the documentation to build its own tool (Adoption Certificate No. 0001-2024).",
+      "es": "Lo construí después de que una compañera con discapacidad auditiva no tuviera forma de seguir las clases en tiempo real. Integré reconocimiento de voz de código abierto (Mozilla DeepSpeech) con Node.js y NGINX en un sitio web funcional y lo documenté. Recibió mención de tesis meritoria (Mención de Honor). El SENA Regional Amazonas adoptó la tesis y usó la documentación para construir su propia herramienta (Certificado de Adopción No. 0001-2024)."
     },
     "publicationUrl": "https://repositorio.ecci.edu.co/entities/publication/7fd3d03e-a92f-4be0-8b53-f291f6337808"
   },
@@ -159,50 +158,82 @@
   ],
   "experience": [
     {
-      "company": "Self-Employed",
+      "company": "Mirai Super Intelligence",
       "role": {
-        "en": "Freelance Automation Engineer",
-        "es": "Ingeniero freelance de automatización"
+        "en": "Co-founder & CTO",
+        "es": "Cofundador y CTO"
       },
       "period": {
-        "en": "Bogotá · Apr 2024 – Present",
-        "es": "Bogotá · Abr 2024 – Presente"
+        "en": "Remote · Aug 2026 – Dec 2026",
+        "es": "Remoto · ago 2026 – dic 2026"
       },
       "description": {
-        "en": "Designing and deploying automation workflows integrating REST APIs, webhooks, and Python scripts to reduce operational overhead. Maintaining the open-source voice-recognition accessibility tool adopted by SENA Regional Amazonas and Universidad ECCI. Speaker at cybersecurity and network security conferences.",
-        "es": "Diseño y despliego flujos de automatización que integran APIs REST, webhooks y scripts en Python para reducir la carga operativa. Mantengo la herramienta de accesibilidad de reconocimiento de voz de código abierto adoptada por SENA Regional Amazonas y la Universidad ECCI. También participo como ponente en conferencias de ciberseguridad y seguridad de redes."
+        "en": "Pre-launch AI startup. I ran engineering with AI coding agents: decisions, release process, audits, Google Cloud deployment, hand testing. I devised the agentic method the team worked by: an orchestrator model that plans and reviews, worker models for routine tasks, and written handoffs. We stopped before launch.",
+        "es": "Startup de IA en etapa previa al lanzamiento. Dirigí la ingeniería con agentes de IA de programación: decisiones, proceso de releases, auditorías, despliegue en Google Cloud y pruebas manuales. Diseñé el método agéntico con el que trabajó el equipo: un modelo orquestador que planea y revisa, modelos de trabajo para lo rutinario y relevos escritos. Nos detuvimos antes del lanzamiento."
       },
       "tags": [
         {
-          "en": "Automation",
-          "es": "Automatización"
-        },
-        "n8n",
-        "Python",
-        "APIs",
-        {
-          "en": "Open Source",
-          "es": "Código abierto"
+          "en": "AI coding agents",
+          "es": "Agentes de IA de programación"
         },
         {
-          "en": "Accessibility",
-          "es": "Accesibilidad"
+          "en": "Release process",
+          "es": "Proceso de releases"
+        },
+        {
+          "en": "Audits",
+          "es": "Auditorías"
+        },
+        "Google Cloud",
+        {
+          "en": "Hand testing",
+          "es": "Pruebas manuales"
+        }
+      ]
+    },
+    {
+      "company": "LuchoLabs",
+      "role": {
+        "en": "Founder, AI Automation Engineer",
+        "es": "Fundador, ingeniero de automatización con IA"
+      },
+      "period": {
+        "en": "Bogotá · Remote · Jan 2025 – Present",
+        "es": "Bogotá · Remoto · ene 2025 – presente"
+      },
+      "description": {
+        "en": "AI assistants and automation for small businesses. Paying client since November 2026: I built and sold a WhatsApp AI assistant to Reserva Natural Fute, a bird reserve, and maintain it for a monthly fee. It answers from a knowledge base I curated (227 bird species, opening rules, booking steps) and passes to staff what it cannot answer. It ran its test phase with the owner, replying to two approved numbers, and I tuned it from its first week of conversations (247 replies delivered). It is paused while the road to the reserve is closed and resumes in January 2027, before it opens to visitors. It has a fallback AI provider and runs as a service on a Linux VPS I hardened (key-only SSH, no root login, firewall). I also designed and shipped lucholabs.dev and published a written delivery method for AI-assisted projects, with a validation script and tests (github.com/lualducor/metodology).",
+        "es": "Asistentes de IA y automatización para pequeños negocios. Cliente de pago desde noviembre de 2026: construí y vendí un asistente de IA en WhatsApp a la Reserva Natural Fute, una reserva de aves, y lo mantengo por una tarifa mensual. Responde desde una base de conocimiento que curé (227 especies de aves, reglas de visita, pasos de reserva) y le pasa al personal lo que no puede responder. Hizo su fase de prueba con la persona dueña de la reserva, respondiendo a dos números aprobados, y lo ajusté a partir de su primera semana de conversaciones (247 respuestas entregadas). Está en pausa mientras la vía a la reserva está cerrada y se reanuda en enero de 2027, antes de abrirse a los visitantes. Tiene un proveedor de IA de respaldo y corre como servicio en un VPS Linux que endurecí (SSH solo con llave, sin acceso root, firewall). También diseñé y lancé lucholabs.dev y publiqué un método de entrega escrito para proyectos asistidos por IA, con un script de validación y pruebas (github.com/lualducor/metodology)."
+      },
+      "tags": [
+        {
+          "en": "WhatsApp AI assistants",
+          "es": "Asistentes de IA en WhatsApp"
+        },
+        {
+          "en": "LLM APIs",
+          "es": "APIs de LLM"
+        },
+        "Linux",
+        {
+          "en": "VPS hardening",
+          "es": "Endurecimiento de VPS"
         }
       ]
     },
     {
       "company": "Funktronic Labs",
       "role": {
-        "en": "QA Tester (Contract)",
-        "es": "QA Tester (contrato)"
+        "en": "Quality Assurance Specialist (contract)",
+        "es": "Especialista en aseguramiento de calidad (contrato)"
       },
       "period": {
-        "en": "Remote · Jan 2024 – Dec 2024",
-        "es": "Remoto · Ene 2024 – Dic 2024"
+        "en": "Los Angeles, USA (remote) · Jan 2024 – Dec 2024",
+        "es": "Los Ángeles, EE. UU. (remoto) · ene 2024 – dic 2024"
       },
       "description": {
-        "en": "Executed manual regression and sanity testing across software builds for a US-based game development studio. Documented structured bug reports with reproduction steps, severity ratings, and expected vs actual behavior. Served as bridge between engineering and end-user experience, retesting patches to confirm resolution.",
-        "es": "Ejecuté pruebas manuales de regresión y sanity sobre builds de software para un estudio de desarrollo de videojuegos con base en EE. UU. Documenté reportes de bugs estructurados con pasos de reproducción, niveles de severidad y comportamiento esperado vs. real. Serví como puente entre ingeniería y experiencia de usuario final, volviendo a probar parches para confirmar su resolución."
+        "en": "Ran exploratory, regression and sanity tests on game builds for a US studio and found functional defects, gameplay bugs and usability problems. Wrote bug reports with reproduction steps, severity and expected versus actual behaviour, worked directly with the developers in English, and re-tested fixes before each release.",
+        "es": "Ejecuté pruebas exploratorias, de regresión y de sanity sobre builds de videojuegos para un estudio de EE. UU. y encontré defectos funcionales, bugs de jugabilidad y problemas de usabilidad. Escribí reportes de bugs con pasos de reproducción, severidad y comportamiento esperado frente al real, trabajé directamente con los desarrolladores en inglés y volví a probar las correcciones antes de cada release."
       },
       "tags": [
         "QA",
@@ -211,39 +242,62 @@
           "es": "Pruebas de regresión"
         },
         {
-          "en": "Bug Tracking",
-          "es": "Seguimiento de bugs"
+          "en": "Bug Reports",
+          "es": "Reportes de bugs"
         },
-        "Remote",
+        "Remote"
+      ]
+    },
+    {
+      "company": "Spooky House",
+      "role": {
+        "en": "Technical Support Professional",
+        "es": "Profesional de soporte técnico"
+      },
+      "period": {
+        "en": "Bogotá · Jan 2020 – Dec 2022",
+        "es": "Bogotá · ene 2020 – dic 2022"
+      },
+      "description": {
+        "en": "Supported and maintained in-store computers, point-of-sale systems and network equipment; diagnosed and repaired hardware; helped staff and customers with technical problems.",
+        "es": "Di soporte y mantenimiento a computadores de tienda, sistemas de punto de venta y equipos de red; diagnostiqué y reparé hardware; ayudé al personal y a los clientes con problemas técnicos."
+      },
+      "tags": [
         {
-          "en": "Technical Docs",
-          "es": "Documentación técnica"
-        }
+          "en": "IT Support",
+          "es": "Soporte TI"
+        },
+        {
+          "en": "POS Systems",
+          "es": "Sistemas POS"
+        },
+        {
+          "en": "Networking",
+          "es": "Redes"
+        },
+        "Hardware"
       ]
     }
   ],
   "projects": [
     {
-      "name": "Boveda",
-      "slug": "boveda",
+      "name": "cameIAndo",
+      "slug": "cameiando",
       "tagline": {
-        "en": "Personal finance dashboard for Colombian bank accounts",
-        "es": "Panel de finanzas personales para cuentas bancarias colombianas"
+        "en": "Job search for Colombia: it reads employer career pages and hands you one filtered list a day.",
+        "es": "Búsqueda de empleo para Colombia: lee los portales de empleo de las empresas y te entrega una lista filtrada al día."
       },
       "description": {
-        "en": "A local-first fintech experiment exploring structured financial data, rule-based automation, and programmable workflows built on top of Colombian bank statement exports.",
-        "es": "Un experimento fintech local-first que explora datos financieros estructurados, automatización basada en reglas y flujos programables construidos sobre exportaciones de extractos bancarios colombianos."
+        "en": "A job-search tool for Colombia. It automates the search, not the application: it finds and filters openings, and the person applies. I am building it now, until January 2027.",
+        "es": "Una herramienta de búsqueda de empleo para Colombia. Automatiza la búsqueda, no la postulación: encuentra y filtra vacantes, y la persona se postula. Lo estoy construyendo ahora, hasta enero de 2027."
       },
       "stack": [
-        "Python",
-        "FastAPI",
-        "SQLite",
-        "SQLAlchemy",
-        "React"
+        "TypeScript",
+        "Node.js"
       ],
       "status": {
-        "en": "In Progress",
-        "es": "En progreso"
+        "en": "Building now · until January 2027",
+        "es": "En construcción · hasta enero de 2027"
       },
       "statusColor": "rgba(34,197,94,0.7)",
       "featuredOnCv": true,
@@ -252,20 +306,20 @@
       "isArchived": false,
       "isKilled": false,
       "cvTagline": {
-        "en": "Personal finance dashboard for Colombian bank accounts",
-        "es": "Panel de finanzas personales para cuentas bancarias colombianas"
+        "en": "Job search for Colombia: it reads employer career pages and hands you one filtered list a day.",
+        "es": "Búsqueda de empleo para Colombia: lee los portales de empleo de las empresas y te entrega una lista filtrada al día."
       },
       "cvDescription": {
-        "en": "Boveda is a local-first personal finance dashboard built for Colombian bank accounts. Colombian banks don't expose transaction APIs, so every existing budgeting tool requires cloud access or credential sharing. Boveda takes a different approach: it parses statement exports (PDF, XLSX, CSV) from Bancolombia, Nequi, and Daviplata, extracts structured transaction data using rule-based parsers per bank, and stores everything locally in SQLite with zero cloud sync. The backend runs on Python 3.12, FastAPI, and SQLAlchemy with Alembic migrations. Each bank has its own parser module handling format inconsistencies, implicit sign inference, and category tagging without machine learning. The API serves structured financial data to a React frontend in progress. Full pytest coverage across parser and API layers. Local-first by design: no credential exposure, no third-party data access, no subscription required to understand your own finances.",
-        "es": "Boveda es un panel de finanzas personales local-first construido para cuentas bancarias colombianas. Los bancos colombianos no exponen APIs de transacciones, así que toda herramienta de presupuesto existente exige acceso a la nube o compartir credenciales. Boveda toma un camino distinto: procesa exportaciones de extractos (PDF, XLSX, CSV) de Bancolombia, Nequi y Daviplata, extrae datos estructurados de transacciones mediante parsers basados en reglas por banco y guarda todo localmente en SQLite, sin sincronización en la nube. El backend corre sobre Python 3.12, FastAPI y SQLAlchemy con migraciones Alembic. Cada banco tiene su propio módulo parser para manejar inconsistencias de formato, inferencia implícita de signos y categorización sin machine learning. La API entrega datos financieros estructurados a un frontend en React todavía en desarrollo. Cobertura completa con pytest en las capas de parser y API. Local-first por diseño: sin exposición de credenciales, sin acceso de terceros a los datos y sin suscripción para entender tus propias finanzas."
+        "en": "cameIAndo is a job-search tool for Colombia. The goal is to automate the search, not the application: it finds and filters openings, and the person applies. What runs today, since December 15, 2026, is the sourcer: it reads public employer career portals on five hiring platforms (Teamtailor, SmartRecruiters, Pandapé, Greenhouse, Lever) and writes one filtered list a day. Its first run stored 8,554 postings from 90 employers, and it runs daily on a timer. I am its first user, for my own job search. It is TypeScript on Node with zero dependencies and 61 tests, built by AI coding agents to my specification; independent agents check each adapter against the portals' own counters. The web app is designed, not built. I am building it now, until January 2027.",
+        "es": "cameIAndo es una herramienta de búsqueda de empleo para Colombia. La meta es automatizar la búsqueda, no la postulación: encuentra y filtra vacantes, y la persona se postula. Lo que corre hoy, desde el 15 de diciembre de 2026, es el buscador de vacantes: lee los portales de empleo públicos de las empresas en cinco plataformas de contratación (Teamtailor, SmartRecruiters, Pandapé, Greenhouse, Lever) y escribe una lista filtrada al día. Su primera ejecución guardó 8.554 vacantes de 90 empresas, y corre a diario con un temporizador. Yo soy su primer usuario, para mi propia búsqueda de empleo. Está hecho en TypeScript sobre Node, sin dependencias y con 61 pruebas, construido por agentes de IA de programación según mi especificación; agentes independientes verifican cada adaptador contra los contadores de los propios portales. La aplicación web está diseñada, no construida. Lo estoy construyendo ahora, hasta enero de 2027."
       },
       "labTagline": {
-        "en": "Personal finance dashboard for Colombian bank accounts",
-        "es": "Panel de finanzas personales para cuentas bancarias colombianas"
+        "en": "Job search for Colombia: it reads employer career pages and hands you one filtered list a day.",
+        "es": "Búsqueda de empleo para Colombia: lee los portales de empleo de las empresas y te entrega una lista filtrada al día."
       },
       "labDescription": {
-        "en": "Boveda started as a personal frustration: I wanted to track my finances but every tool required trusting a third party with my bank credentials or uploading statements to a cloud dashboard. The solution was to keep the data where it belongs — on the device. The core is a set of bank-specific statement parsers (Bancolombia, Nequi, Daviplata) that handle the quirks of each bank's export format: implicit credit/debit signs, inconsistent column names, encoding edge cases. Parsed transactions land in a local SQLite database served through a FastAPI REST API. The architecture is intentionally boring: Python 3.12, SQLAlchemy, Alembic, pytest. No AI, no cloud, no magic. The project is also a forcing function for understanding a real structural gap in Colombian fintech: banks don't expose APIs, which means users either share credentials or stay unaware of their spending. Local-first isn't a preference here — it's the only architecture that doesn't compromise user privacy.",
-        "es": "Boveda nació de una frustración personal: quería llevar control de mis finanzas pero toda herramienta exigía confiarle mis credenciales bancarias a un tercero o subir extractos a un dashboard en la nube. La solución era dejar los datos donde pertenecen — en el dispositivo. El núcleo es un conjunto de parsers de extractos específicos por banco (Bancolombia, Nequi, Daviplata) que manejan las rarezas del formato de exportación de cada banco: signos implícitos de débito/crédito, nombres de columnas inconsistentes, casos borde de codificación. Las transacciones procesadas aterrizan en una base SQLite local servida por una REST API de FastAPI. La arquitectura es intencionalmente aburrida: Python 3.12, SQLAlchemy, Alembic, pytest. Sin IA, sin nube, sin magia. El proyecto también es una excusa funcional para entender una brecha estructural real del fintech colombiano: los bancos no exponen APIs, lo que significa que los usuarios comparten credenciales o se quedan sin conocer sus propios gastos. Local-first no es una preferencia aquí — es la única arquitectura que no compromete la privacidad del usuario."
+        "en": "cameIAndo is a job-search tool for Colombia. The goal is to automate the search, not the application: it finds and filters openings, and the person applies. What runs today, since December 15, 2026, is the sourcer: it reads public employer career portals on five hiring platforms (Teamtailor, SmartRecruiters, Pandapé, Greenhouse, Lever) and writes one filtered list a day. Its first run stored 8,554 postings from 90 employers, and it runs daily on a timer. I am its first user, for my own job search. It is TypeScript on Node with zero dependencies and 61 tests, built by AI coding agents to my specification; independent agents check each adapter against the portals' own counters. The web app is designed, not built. I am building it now, until January 2027.",
+        "es": "cameIAndo es una herramienta de búsqueda de empleo para Colombia. La meta es automatizar la búsqueda, no la postulación: encuentra y filtra vacantes, y la persona se postula. Lo que corre hoy, desde el 15 de diciembre de 2026, es el buscador de vacantes: lee los portales de empleo públicos de las empresas en cinco plataformas de contratación (Teamtailor, SmartRecruiters, Pandapé, Greenhouse, Lever) y escribe una lista filtrada al día. Su primera ejecución guardó 8.554 vacantes de 90 empresas, y corre a diario con un temporizador. Yo soy su primer usuario, para mi propia búsqueda de empleo. Está hecho en TypeScript sobre Node, sin dependencias y con 61 pruebas, construido por agentes de IA de programación según mi especificación; agentes independientes verifican cada adaptador contra los contadores de los propios portales. La aplicación web está diseñada, no construida. Lo estoy construyendo ahora, hasta enero de 2027."
       },
       "labQuote": "",
       "labFeatures": [],
@@ -278,47 +332,46 @@
       "repoUrl": null
     },
     {
-      "name": "Anti-Phishing Shield",
-      "slug": "anti-phishing-shield",
+      "name": "WhatsApp AI · Reserva Natural Fute",
+      "slug": "whatsapp-assistant",
       "tagline": {
-        "en": "Planned open-source phishing protection for elderly users",
-        "es": "Protección contra phishing para adultos mayores — concepto de código abierto"
+        "en": "WhatsApp AI assistant for nature reserves and lodges",
+        "es": "Asistente de IA en WhatsApp para reservas naturales y hospedajes"
       },
       "description": {
-        "en": "A planned open-source tool to help elderly users identify and avoid email phishing attacks. At the design stage — not yet in development. The goal: analyze suspicious emails and produce plain-language warnings non-technical users can act on.",
-        "es": "Una herramienta de código abierto en etapa de diseño — aún no en desarrollo — para ayudar a adultos mayores a identificar y evitar phishing por correo. El objetivo: analizar correos sospechosos y entregar alertas en lenguaje claro que usuarios no técnicos puedan seguir."
+        "en": "Built and sold to Reserva Natural Fute, a bird reserve. It ran its test phase with the owner; it is paused while the road to the reserve is closed and resumes in January 2027, before it opens to visitors.",
+        "es": "Construido y vendido a la Reserva Natural Fute, una reserva de aves. Hizo su fase de prueba con la persona dueña de la reserva; está en pausa mientras la vía a la reserva está cerrada y se reanuda en enero de 2027, antes de abrirse a los visitantes."
       },
       "stack": [
-        "Python",
-        "Open Source",
-        "Email Analysis",
-        "Accessibility"
+        "WhatsApp",
+        "LLM APIs",
+        "Linux"
       ],
       "status": {
-        "en": "Concept",
-        "es": "Concepto"
+        "en": "Paying client · paused until January 2027",
+        "es": "Cliente de pago · en pausa hasta enero de 2027"
       },
-      "statusColor": "rgba(148,163,184,0.7)",
-      "featuredOnCv": true,
+      "statusColor": "rgba(34,197,94,0.7)",
+      "featuredOnCv": false,
       "featuredOnLab": true,
       "isHeadline": false,
       "isArchived": false,
       "isKilled": false,
       "cvTagline": {
-        "en": "Planned open-source phishing protection for elderly users",
-        "es": "Protección contra phishing para adultos mayores — concepto de código abierto"
+        "en": "WhatsApp AI assistant for nature reserves and lodges",
+        "es": "Asistente de IA en WhatsApp para reservas naturales y hospedajes"
       },
       "cvDescription": {
-        "en": "Anti-Phishing Shield is a planned open-source phishing detection tool aimed at elderly and non-technical users. It is currently at the concept and design stage — no code has shipped yet, and this page describes the design intent. Most security tools produce jargon-heavy output that the highest-risk population can't act on. The design goal: analyze a suspicious email or link, then output a plain-language warning and a recommended action that a 70-year-old can follow immediately. The planned detection layer evaluates sender metadata, URL structure, urgency-language patterns, and brand impersonation signals, presented as a simple risk rating with a one-sentence explanation and no security vocabulary. Target deployment contexts are elder care, family networks, and NGOs running digital literacy programs in Latin America, with outputs in Spanish and English. It will be open source and designed to run without cloud dependencies, so families can operate it themselves.",
-        "es": "Anti-Phishing Shield es una herramienta de detección de phishing de código abierto, planeada para adultos mayores y usuarios no técnicos. Está en etapa de concepto y diseño — todavía no hay código publicado; esta página describe la intención de diseño. La mayoría de las herramientas de seguridad producen jerga que la población de mayor riesgo no puede usar. La meta de diseño: analizar un correo o enlace sospechoso y entregar una advertencia en lenguaje claro con una acción recomendada que una persona de 70 años pueda seguir de inmediato. La capa de detección planeada evalúa metadatos del remitente, estructura de URLs, patrones de lenguaje de urgencia y señales de suplantación de marca, presentados como una calificación simple de riesgo con una explicación de una frase. Los contextos de despliegue objetivo son cuidado de adultos mayores, redes familiares y ONG con programas de alfabetización digital en América Latina, con salidas en español e inglés. Será de código abierto y diseñada para funcionar sin dependencias de nube, de modo que las familias puedan operarla por sí mismas."
+        "en": "Paying client since November 2026: I built and sold a WhatsApp AI assistant to Reserva Natural Fute, a bird reserve, and maintain it for a monthly fee. It answers from a knowledge base I curated (227 bird species, opening rules, booking steps) and passes to staff what it cannot answer. It ran its test phase with the owner, replying to two approved numbers, and I tuned it from its first week of conversations (247 replies delivered). It is paused while the road to the reserve is closed and resumes in January 2027, before it opens to visitors. It has a fallback AI provider and runs as a service on a Linux VPS I hardened (key-only SSH, no root login, firewall).",
+        "es": "Cliente de pago desde noviembre de 2026: construí y vendí un asistente de IA en WhatsApp a la Reserva Natural Fute, una reserva de aves, y lo mantengo por una tarifa mensual. Responde desde una base de conocimiento que curé (227 especies de aves, reglas de visita, pasos de reserva) y le pasa al personal lo que no puede responder. Hizo su fase de prueba con la persona dueña de la reserva, respondiendo a dos números aprobados, y lo ajusté a partir de su primera semana de conversaciones (247 respuestas entregadas). Está en pausa mientras la vía a la reserva está cerrada y se reanuda en enero de 2027, antes de abrirse a los visitantes. Tiene un proveedor de IA de respaldo y corre como servicio en un VPS Linux que endurecí (SSH solo con llave, sin acceso root, firewall)."
       },
       "labTagline": {
-        "en": "Planned open-source phishing protection for elderly users",
-        "es": "Protección contra phishing para adultos mayores — concepto de código abierto"
+        "en": "WhatsApp AI assistant for nature reserves and lodges",
+        "es": "Asistente de IA en WhatsApp para reservas naturales y hospedajes"
       },
       "labDescription": {
-        "en": "Most phishing protection is built for enterprise IT teams — it lives in corporate email gateways that users never see. The population most targeted by phishing (elderly users, first-generation internet users, digitally underserved communities in LATAM) gets zero benefit from enterprise security tooling. Anti-Phishing Shield is designed for that population. It is at the concept stage — design written, no code yet. The plan: analyze suspicious emails and links locally, and answer in plain language a non-technical person can act on.",
-        "es": "La mayoría de la protección contra phishing se construye para equipos de TI empresariales — vive en gateways de correo corporativo que el usuario nunca ve. La población más atacada (adultos mayores, usuarios de primera generación en internet, comunidades digitalmente desatendidas en LATAM) no recibe ningún beneficio de esas herramientas. Anti-Phishing Shield se diseña para esa población. Está en etapa de concepto — diseño escrito, sin código aún. El plan: analizar correos y enlaces sospechosos localmente y responder en lenguaje claro que una persona no técnica pueda seguir."
+        "en": "Paying client since November 2026: I built and sold a WhatsApp AI assistant to Reserva Natural Fute, a bird reserve, and maintain it for a monthly fee. It answers from a knowledge base I curated (227 bird species, opening rules, booking steps) and passes to staff what it cannot answer. It ran its test phase with the owner, replying to two approved numbers, and I tuned it from its first week of conversations (247 replies delivered). It is paused while the road to the reserve is closed and resumes in January 2027, before it opens to visitors. It has a fallback AI provider and runs as a service on a Linux VPS I hardened (key-only SSH, no root login, firewall).",
+        "es": "Cliente de pago desde noviembre de 2026: construí y vendí un asistente de IA en WhatsApp a la Reserva Natural Fute, una reserva de aves, y lo mantengo por una tarifa mensual. Responde desde una base de conocimiento que curé (227 especies de aves, reglas de visita, pasos de reserva) y le pasa al personal lo que no puede responder. Hizo su fase de prueba con la persona dueña de la reserva, respondiendo a dos números aprobados, y lo ajusté a partir de su primera semana de conversaciones (247 respuestas entregadas). Está en pausa mientras la vía a la reserva está cerrada y se reanuda en enero de 2027, antes de abrirse a los visitantes. Tiene un proveedor de IA de respaldo y corre como servicio en un VPS Linux que endurecí (SSH solo con llave, sin acceso root, firewall)."
       },
       "labQuote": "",
       "labFeatures": [],
@@ -334,24 +387,19 @@
       "name": "SUPERFARM",
       "slug": "superfarm",
       "tagline": {
-        "en": "Open agricultural intelligence infrastructure",
-        "es": "Infraestructura abierta de inteligencia agrícola"
+        "en": "A shared context that farm agents reason over",
+        "es": "Un contexto compartido sobre el que razonan agentes agrícolas"
       },
       "description": {
-        "en": "An open-source runtime and orchestration harness for agricultural AI agents built around shared farm memory, pluggable model routing, telemetry, and modular specialist agents.",
-        "es": "Un runtime open source y harness de orquestación para agentes de IA agrícolas construido alrededor de memoria compartida de finca, ruteo de modelos conectable, telemetría y agentes especialistas modulares."
+        "en": "A shared context that farm agents reason over. An idea, not yet tested with farmers. No code.",
+        "es": "Un contexto compartido sobre el que razonan agentes agrícolas. Una idea, todavía sin probar con agricultores. Sin código."
       },
       "stack": [
-        "Python",
-        "Multi-Agent Systems",
-        "GIS",
-        "IoT",
-        "LLMs",
-        "Open Source"
+        "Multi-Agent Systems"
       ],
       "status": {
-        "en": "Research",
-        "es": "Investigación"
+        "en": "Research note",
+        "es": "Nota de investigación"
       },
       "statusColor": "rgba(221,221,221,0.7)",
       "featuredOnCv": true,
@@ -360,20 +408,214 @@
       "isArchived": false,
       "isKilled": false,
       "cvTagline": {
-        "en": "Open agricultural intelligence infrastructure",
-        "es": "Infraestructura abierta de inteligencia agrícola"
+        "en": "A shared context that farm agents reason over",
+        "es": "Un contexto compartido sobre el que razonan agentes agrícolas"
       },
       "cvDescription": {
-        "en": "SUPERFARM is an open-source runtime and orchestration layer for agricultural AI agents. Modern precision agriculture generates constant sensor data — soil moisture, crop health, weather, equipment telemetry — but most AI tools treat each stream in isolation. SUPERFARM connects them through shared farm memory: a structured context layer that specialist agents read and write, enabling cross-domain reasoning between a soil moisture agent and a crop disease agent. The architecture supports pluggable model routing (swap LLM providers without rewiring agents), persistent telemetry for auditability, and modular specialist agents that extend without touching the core runtime. Designed for small and medium farms in LATAM that can't afford enterprise precision agriculture platforms but can run open-source tooling on affordable hardware. Built with Python, designed for edge deployment. Current status: research and architecture phase, core orchestration layer under development.",
-        "es": "SUPERFARM es un runtime open source y una capa de orquestación para agentes de IA agrícolas. La agricultura de precisión moderna genera datos constantes de sensores — humedad del suelo, salud de cultivos, clima, telemetría de equipos — pero la mayoría de herramientas de IA tratan cada flujo en aislamiento. SUPERFARM los conecta mediante memoria compartida de finca: una capa de contexto estructurado que los agentes especialistas leen y escriben, habilitando razonamiento entre dominios entre un agente de humedad del suelo y un agente de enfermedades de cultivos. La arquitectura soporta ruteo de modelos conectable (cambia proveedores de LLM sin recablear agentes), telemetría persistente para auditabilidad y agentes especialistas modulares que se extienden sin tocar el runtime core. Diseñada para fincas pequeñas y medianas en LATAM que no pueden costear plataformas enterprise de agricultura de precisión pero sí pueden correr tooling open source sobre hardware asequible. Construida con Python, diseñada para despliegue en el borde. Estado actual: fase de investigación y arquitectura; capa central de orquestación en desarrollo."
+        "en": "A shared context that farm agents reason over. An idea, not yet tested with farmers. No code.",
+        "es": "Un contexto compartido sobre el que razonan agentes agrícolas. Una idea, todavía sin probar con agricultores. Sin código."
       },
       "labTagline": {
-        "en": "Open agricultural intelligence infrastructure",
-        "es": "Infraestructura abierta de inteligencia agrícola"
+        "en": "A shared context that farm agents reason over",
+        "es": "Un contexto compartido sobre el que razonan agentes agrícolas"
       },
       "labDescription": {
-        "en": "Agriculture produces more data than almost any other sector and uses almost none of it well. SUPERFARM is an attempt to close that ratio for farmers who don't have enterprise budgets. The core insight is shared farm memory — a structured context layer that AI agents read and write, so specialist agents coordinate rather than operate in silos. A soil sensor agent, a pest detection agent, and a weather pattern agent all write to the same context. A planning agent reads all of it and reasons across domains. The orchestration layer handles model routing (swap the underlying LLM without rewiring your agents), telemetry (audit what the system decided and why), and module isolation (a broken agent doesn't take down the farm). The target user is a medium-scale farmer in LATAM with reasonable connectivity and a limited budget — not an enterprise with a dedicated data science team. The project asks what infrastructure-as-agricultural-intelligence looks like when built from the ground up for that user.",
-        "es": "La agricultura produce más datos que casi cualquier otro sector y usa bien casi ninguno de ellos. SUPERFARM es un intento de cerrar esa proporción para agricultores que no tienen presupuestos enterprise. La intuición central es la memoria compartida de la finca — una capa de contexto estructurado que los agentes de IA leen y escriben, para que los agentes especializados se coordinen en vez de operar en silos. Un agente de sensor de suelo, un agente de detección de plagas y un agente de patrones climáticos escriben todos sobre el mismo contexto. Un agente de planificación lee todo eso y razona a través de dominios. La capa de orquestación maneja el ruteo de modelos (cambia el LLM subyacente sin recablear tus agentes), telemetría (auditar qué decidió el sistema y por qué) y aislamiento de módulos (un agente roto no tumba la finca). El usuario objetivo es un agricultor mediano en LATAM con conectividad razonable y presupuesto limitado — no un enterprise con un equipo dedicado de data science. El proyecto pregunta cómo se ve la infraestructura-como-inteligencia-agrícola cuando se construye desde cero para ese usuario."
+        "en": "A shared context that farm agents reason over. An idea, not yet tested with farmers. No code.",
+        "es": "Un contexto compartido sobre el que razonan agentes agrícolas. Una idea, todavía sin probar con agricultores. Sin código."
+      },
+      "labQuote": "",
+      "labFeatures": [],
+      "labVision": "",
+      "links": {
+        "github": null,
+        "demo": null,
+        "paper": null
+      },
+      "repoUrl": null
+    },
+    {
+      "name": "Mirai Super Intelligence",
+      "slug": "mirai",
+      "tagline": {
+        "en": "Pre-launch AI startup",
+        "es": "Startup de IA en etapa previa al lanzamiento"
+      },
+      "description": {
+        "en": "Pre-launch AI startup. We stopped before launch.",
+        "es": "Startup de IA en etapa previa al lanzamiento. Nos detuvimos antes del lanzamiento."
+      },
+      "stack": [
+        "AI coding agents",
+        "Release process",
+        "Google Cloud"
+      ],
+      "status": {
+        "en": "Stopped before launch",
+        "es": "Detenido antes del lanzamiento"
+      },
+      "statusColor": "red",
+      "featuredOnCv": false,
+      "featuredOnLab": true,
+      "isHeadline": false,
+      "isArchived": true,
+      "isKilled": true,
+      "cvTagline": {
+        "en": "Pre-launch AI startup — stopped 2026",
+        "es": "Startup de IA previa al lanzamiento — detenida 2026"
+      },
+      "cvDescription": {
+        "en": "Mirai Super Intelligence was a pre-launch AI startup. I was co-founder and CTO from August to December 2026. We stopped before launch when the money ran out; we had no outside users. What I got wrong, on my side: I built release gates, audits and decision records for a product that nobody outside the team had used. I kept improving it instead of putting it in front of a stranger. I asked AI auditors whether it was safe to ship, and never asked a person whether they needed it.",
+        "es": "Mirai Super Intelligence fue una startup de IA en etapa previa al lanzamiento. Fui cofundador y CTO de agosto a diciembre de 2026. Nos detuvimos antes del lanzamiento cuando se acabó el dinero; no tuvimos usuarios externos. Lo que hice mal, de mi lado: construí controles de release, auditorías y registros de decisiones para un producto que nadie fuera del equipo había usado. Seguí mejorándolo en vez de ponerlo frente a un desconocido. Les pregunté a auditores de IA si era seguro lanzarlo, y nunca le pregunté a una persona si lo necesitaba."
+      },
+      "labTagline": {
+        "en": "Pre-launch AI startup",
+        "es": "Startup de IA en etapa previa al lanzamiento"
+      },
+      "labDescription": {
+        "en": "Mirai Super Intelligence was a pre-launch AI startup. I was co-founder and CTO from August to December 2026. We stopped before launch when the money ran out; we had no outside users. What I got wrong, on my side: I built release gates, audits and decision records for a product that nobody outside the team had used. I kept improving it instead of putting it in front of a stranger. I asked AI auditors whether it was safe to ship, and never asked a person whether they needed it.",
+        "es": "Mirai Super Intelligence fue una startup de IA en etapa previa al lanzamiento. Fui cofundador y CTO de agosto a diciembre de 2026. Nos detuvimos antes del lanzamiento cuando se acabó el dinero; no tuvimos usuarios externos. Lo que hice mal, de mi lado: construí controles de release, auditorías y registros de decisiones para un producto que nadie fuera del equipo había usado. Seguí mejorándolo en vez de ponerlo frente a un desconocido. Les pregunté a auditores de IA si era seguro lanzarlo, y nunca le pregunté a una persona si lo necesitaba."
+      },
+      "labQuote": {
+        "en": "I built the process first and looked for the customer second.",
+        "es": "Construí el proceso primero y busqué al cliente después."
+      },
+      "labFeatures": [
+        {
+          "en": "No outside users",
+          "es": "Sin usuarios externos"
+        },
+        {
+          "en": "Process before customers",
+          "es": "Proceso antes que clientes"
+        },
+        {
+          "en": "Polish instead of release",
+          "es": "Pulir en vez de lanzar"
+        },
+        {
+          "en": "AI auditors instead of people",
+          "es": "Auditores de IA en vez de personas"
+        }
+      ],
+      "labVision": {
+        "en": "stopped before launch. what I kept is the method: direct AI agents, verify their work, release with discipline. now the user comes first.",
+        "es": "detenido antes del lanzamiento. lo que conservé es el método: dirigir agentes de IA, verificar su trabajo, lanzar con disciplina. ahora el usuario va primero."
+      },
+      "links": {
+        "github": null,
+        "demo": null,
+        "paper": null
+      },
+      "repoUrl": null
+    },
+    {
+      "name": "Boveda",
+      "slug": "boveda",
+      "tagline": {
+        "en": "Local-first finance over Colombian bank exports",
+        "es": "Finanzas local-first sobre exportes de bancos colombianos"
+      },
+      "description": {
+        "en": "Local-first finance over Colombian bank exports. Killed: software alone is no longer a moat, and bank data is too private to mix with LLMs.",
+        "es": "Finanzas local-first sobre exportes de bancos colombianos. Cancelado: el software por sí solo ya no es un foso, y los datos bancarios son demasiado privados para mezclarlos con LLMs."
+      },
+      "stack": [
+        "Local-first"
+      ],
+      "status": {
+        "en": "Killed",
+        "es": "Cancelado"
+      },
+      "statusColor": "red",
+      "featuredOnCv": false,
+      "featuredOnLab": true,
+      "isHeadline": false,
+      "isArchived": true,
+      "isKilled": true,
+      "cvTagline": {
+        "en": "Local-first finance over Colombian bank exports — killed 2026",
+        "es": "Finanzas local-first sobre exportes de bancos colombianos — muerto 2026"
+      },
+      "cvDescription": {
+        "en": "Boveda was a local-first finance tool over Colombian bank exports. I decommissioned it for two reasons. First, software alone is no longer a moat: with AI agents anyone can build a statement parser and a dashboard. Second, privacy: bank statements are among the most private data a person has, and mixing them with LLM models raises concerns I would rather not take on.",
+        "es": "Boveda era una herramienta de finanzas local-first sobre exportes de bancos colombianos. La descontinué por dos razones. Primero, el software por sí solo ya no es un foso: con agentes de IA cualquiera puede construir un parser de extractos y un dashboard. Segundo, la privacidad: los extractos bancarios están entre los datos más privados que tiene una persona, y mezclarlos con modelos LLM genera preocupaciones que prefiero no asumir."
+      },
+      "labTagline": {
+        "en": "Local-first finance over Colombian bank exports",
+        "es": "Finanzas local-first sobre exportes de bancos colombianos"
+      },
+      "labDescription": {
+        "en": "Boveda was a local-first finance tool over Colombian bank exports. I decommissioned it for two reasons. First, software alone is no longer a moat: with AI agents anyone can build a statement parser and a dashboard. Second, privacy: bank statements are among the most private data a person has, and mixing them with LLM models raises concerns I would rather not take on.",
+        "es": "Boveda era una herramienta de finanzas local-first sobre exportes de bancos colombianos. La descontinué por dos razones. Primero, el software por sí solo ya no es un foso: con agentes de IA cualquiera puede construir un parser de extractos y un dashboard. Segundo, la privacidad: los extractos bancarios están entre los datos más privados que tiene una persona, y mezclarlos con modelos LLM genera preocupaciones que prefiero no asumir."
+      },
+      "labQuote": {
+        "en": "Software is not a moat anymore. Anyone can build this.",
+        "es": "El software ya no es un foso. Cualquiera puede construir esto."
+      },
+      "labFeatures": [
+        {
+          "en": "No moat",
+          "es": "Sin foso"
+        },
+        {
+          "en": "Privacy of bank data",
+          "es": "Privacidad de los datos bancarios"
+        },
+        {
+          "en": "LLMs near financial data",
+          "es": "LLMs cerca de datos financieros"
+        }
+      ],
+      "labVision": {
+        "en": "decommissioned. cameIAndo took its place.",
+        "es": "descontinuado. cameIAndo ocupó su lugar."
+      },
+      "links": {
+        "github": null,
+        "demo": null,
+        "paper": null
+      },
+      "repoUrl": null
+    },
+    {
+      "name": "Anti-Phishing Shield",
+      "slug": "anti-phishing-shield",
+      "tagline": {
+        "en": "Phishing protection designed for elderly users",
+        "es": "Protección contra phishing diseñada para adultos mayores"
+      },
+      "description": {
+        "en": "Phishing protection designed for elderly users. It stayed a design; I never built it.",
+        "es": "Protección contra phishing diseñada para adultos mayores. Se quedó en diseño; nunca la construí."
+      },
+      "stack": [
+        "Accessibility"
+      ],
+      "status": {
+        "en": "Design only",
+        "es": "Solo diseño"
+      },
+      "statusColor": "rgba(148,163,184,0.7)",
+      "featuredOnCv": false,
+      "featuredOnLab": true,
+      "isHeadline": false,
+      "isArchived": true,
+      "isKilled": false,
+      "cvTagline": {
+        "en": "Phishing protection designed for elderly users",
+        "es": "Protección contra phishing diseñada para adultos mayores"
+      },
+      "cvDescription": {
+        "en": "Phishing protection designed for elderly users. It stayed a design; I never built it.",
+        "es": "Protección contra phishing diseñada para adultos mayores. Se quedó en diseño; nunca la construí."
+      },
+      "labTagline": {
+        "en": "Phishing protection designed for elderly users",
+        "es": "Protección contra phishing diseñada para adultos mayores"
+      },
+      "labDescription": {
+        "en": "Phishing protection designed for elderly users. It stayed a design; I never built it.",
+        "es": "Protección contra phishing diseñada para adultos mayores. Se quedó en diseño; nunca la construí."
       },
       "labQuote": "",
       "labFeatures": [],
@@ -538,52 +780,80 @@
   ],
   "manifesto": [
     {
-      "title": "Systems Thinking",
-      "body": "The durable value sits under the interface: parsers, pipelines, data layers. Backend-first, local-first by default — see Boveda.",
-      "citationProjectSlug": "boveda"
+      "title": {
+        "en": "Systems Thinking",
+        "es": "Pensamiento sistémico"
+      },
+      "body": {
+        "en": "The durable value sits under the interface: the specification, the decisions and the checks. AI agents write most of the code; I own the result — see cameIAndo.",
+        "es": "El valor duradero está debajo de la interfaz: la especificación, las decisiones y las verificaciones. Los agentes de IA escriben la mayor parte del código; yo respondo por el resultado — ver cameIAndo."
+      },
+      "citationProjectSlug": "cameiando"
     },
     {
-      "title": "AI as Infrastructure",
-      "body": "AI agents need prompt-injection testing and red-teamed input handling before they touch users. Security is a design input, not a patch — see the AI & Cybersecurity Forum panel.",
-      "citationProjectSlug": "anti-phishing-shield"
+      "title": {
+        "en": "AI as Infrastructure",
+        "es": "IA como infraestructura"
+      },
+      "body": {
+        "en": "An AI agent needs limits before it talks to users: what it may answer, and when it hands off to a person. The WhatsApp assistant passes to staff what it cannot answer.",
+        "es": "Un agente de IA necesita límites antes de hablar con usuarios: qué puede responder y cuándo pasarle el caso a una persona. El asistente de WhatsApp le pasa al personal lo que no puede responder."
+      },
+      "citationProjectSlug": "whatsapp-assistant"
     },
     {
-      "title": "Cross-Domain Vision",
-      "body": "The same pattern repeats everywhere: parse messy real-world data, add a rule layer, keep it local. Bank statements, phishing emails, farm telemetry — see SUPERFARM.",
+      "title": {
+        "en": "Cross-Domain Vision",
+        "es": "Visión multidominio"
+      },
+      "body": {
+        "en": "The same pattern repeats: messy real-world data, a rule layer, and a person who checks the result. Employer career pages, a reserve's knowledge base, farm context — see SUPERFARM.",
+        "es": "El mismo patrón se repite: datos reales desordenados, una capa de reglas y una persona que verifica el resultado. Portales de empleo, la base de conocimiento de una reserva, el contexto de una finca — ver SUPERFARM."
+      },
       "citationProjectSlug": "superfarm"
     },
     {
-      "title": "Builder-Lab Identity",
-      "body": "I publish what I learn and post-mortem what I kill. The dead experiments matter as much as the live ones — see haycorte and klipper-copilot.",
-      "citationProjectSlug": "haycorte"
+      "title": {
+        "en": "Builder-Lab Identity",
+        "es": "Identidad builder-lab"
+      },
+      "body": {
+        "en": "I publish what I learn and post-mortem what I kill. The dead experiments matter as much as the live ones — see Boveda, haycorte and klipper-copilot.",
+        "es": "Publico lo que aprendo y escribo el postmortem de lo que mato. Los experimentos muertos importan tanto como los vivos — ver Boveda, haycorte y klipper-copilot."
+      },
+      "citationProjectSlug": "boveda"
     }
   ],
   "nowNext": {
     "now": [
-      "Boveda — backend complete, React frontend next",
-      "lucholabs.dev restructure shipping",
-      "Anti-Phishing Shield — prototype phase",
-      "Automation client work"
+      {
+        "en": "cameIAndo — building now, until January 2027: the sourcer runs daily; the web app is designed, not built",
+        "es": "cameIAndo — en construcción ahora, hasta enero de 2027: el buscador de vacantes corre a diario; la aplicación web está diseñada, no construida"
+      },
+      {
+        "en": "WhatsApp assistant for Reserva Natural Fute — test phase done; paused while the road to the reserve is closed, resumes in January 2027",
+        "es": "Asistente de WhatsApp para la Reserva Natural Fute — fase de prueba hecha; en pausa mientras la vía a la reserva está cerrada, se reanuda en enero de 2027"
+      },
+      {
+        "en": "Actively looking for a full-time remote role in AI automation, or in technical support or operations",
+        "es": "Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones"
+      }
     ],
-    "next": [
-      "Merge feat/post-workflow — deploy updated site",
-      "Deploy THELAB deck to lucholabs.dev/lab",
-      "First cornerstone blog post — Boveda build log"
-    ],
-    "recentCommits": [
-      "fix(images): correct slug folder + generate talk WebP variants",
-      "feat(restructure): Phase 1A/2B/2C/3A/3D — measurement + SEO + components",
-      "feat(talks): /talks/:slug route + TalkPage infra + Phase 1B perf"
-    ]
+    "next": [],
+    "recentCommits": []
   },
   "contact": [
     {
       "label": "LinkedIn",
-      "href": "https://www.linkedin.com/in/luis-alberto-duarte-cortes-97748171"
+      "href": "https://www.linkedin.com/in/lualducor"
     },
     {
       "label": "GitHub",
       "href": "https://github.com/lualducor"
+    },
+    {
+      "label": "Methodology",
+      "href": "https://github.com/lualducor/metodology"
     },
     {
       "label": "Email",
@@ -592,10 +862,13 @@
   ],
   "contactMeta": {
     "availability": {
-      "en": "Open to full-time remote Solutions / Forward-Deployed Engineer roles at AI-native companies.",
-      "es": "Disponible para roles remotos de tiempo completo como ingeniero de soluciones / forward-deployed engineer en empresas AI-native."
+      "en": "Actively looking for a full-time remote role in AI automation, or in technical support or operations. Startups that build with AI agents especially. Also: AI assistants for small businesses, and agent setup for small dev teams.",
+      "es": "Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones. Sobre todo en startups que construyen con agentes de IA. También: asistentes de IA para pequeños negocios y configuración de agentes para equipos de desarrollo pequeños."
     },
-    "cta": "Also available for speaking engagements (talks, panels, podcasts) on AI security & prompt injection. Selective freelance work considered.",
+    "cta": {
+      "en": "Also available for talks and panels.",
+      "es": "También disponible para charlas y paneles."
+    },
     "hireHeadline": {
       "en": "HIRE ME",
       "es": "CONTRÁTAME"
@@ -609,12 +882,12 @@
       "es": "Disponible para charlas, paneles y podcasts sobre seguridad en IA e inyección de prompts."
     },
     "freelanceLine": {
-      "en": "Also taking selective freelance work — DM with details.",
-      "es": "También tomo trabajo freelance selectivo — escríbeme por DM con detalles."
+      "en": "Freelance: AI assistants for small businesses and agent setup for small dev teams. See Services.",
+      "es": "Freelance: asistentes de IA para pequeños negocios y configuración de agentes para equipos pequeños de desarrollo. Ver Servicios."
     },
     "notForLine": {
-      "en": "Not a content creator. Not a generalist freelancer. Not building agencies.",
-      "es": "No soy creador de contenido. No soy freelancer generalista. No estoy construyendo agencias."
+      "en": "",
+      "es": ""
     }
   },
   "certificates": [
@@ -683,8 +956,8 @@
       ],
       "heroPhoto": "/talks/ai-cybersecurity-2026/hero.webp",
       "heroPhotoAlt": {
-        "en": "Luis Alberto Duarte Cortés on the panel at the AI & Cybersecurity Forum 2026 in Bogotá.",
-        "es": "Luis Alberto Duarte Cortés en el panel del AI & Cybersecurity Forum 2026 en Bogotá."
+        "en": "Luis Alberto Duarte Cortes on the panel at the AI & Cybersecurity Forum 2026 in Bogotá.",
+        "es": "Luis Alberto Duarte Cortes en el panel del AI & Cybersecurity Forum 2026 en Bogotá."
       },
       "videoUrl": "https://www.youtube.com/embed/gVnZITIY6lY",
       "slidesUrl": null,
@@ -715,15 +988,15 @@
         {
           "src": "/talks/ai-cybersecurity-2026/speaking-proof.webp",
           "alt": {
-            "en": "Luis Alberto Duarte Cortés speaking on the panel, microphone in hand.",
-            "es": "Luis Alberto Duarte Cortés hablando en el panel, con micrófono en mano."
+            "en": "Luis Alberto Duarte Cortes speaking on the panel, microphone in hand.",
+            "es": "Luis Alberto Duarte Cortes hablando en el panel, con micrófono en mano."
           }
         },
         {
           "src": "/talks/ai-cybersecurity-2026/speaking-alt.webp",
           "alt": {
-            "en": "Luis Alberto Duarte Cortés mid-answer with a hand gesture during the panel.",
-            "es": "Luis Alberto Duarte Cortés en plena respuesta, gesticulando con la mano durante el panel."
+            "en": "Luis Alberto Duarte Cortes mid-answer with a hand gesture during the panel.",
+            "es": "Luis Alberto Duarte Cortes en plena respuesta, gesticulando con la mano durante el panel."
           }
         },
         {
@@ -754,34 +1027,70 @@
   ],
   "faq": [
     {
-      "question": "What does Luis Alberto Duarte Cortés specialize in?",
-      "answer": "Luis Alberto Duarte Cortés specializes in AI systems, automation infrastructure, and API integration engineering. He builds backend-first automation pipelines using Python, FastAPI, and n8n, with a focus on AI agent deployment, prompt injection defense, and local-first data systems. He is based in Bogotá, Colombia, and works remotely with companies in US and LATAM time zones."
+      "question": {
+        "en": "What does Luis Alberto Duarte Cortes specialize in?",
+        "es": "¿En qué se especializa Luis Alberto Duarte Cortes?"
+      },
+      "answer": {
+        "en": "Luis Alberto Duarte Cortes is an AI Automation & Technical Operations Engineer in Bogotá, Colombia, working remotely across US and LATAM time zones. He delivers software by directing AI coding agents and verifying what they produce: AI agents write most of the code; he is responsible for the specification, the decisions, the verification and the result. His skills cover AI delivery (Claude Code, OpenAI Codex CLI, Gemini, MCP tools), automation (n8n, REST APIs, webhooks, WhatsApp AI assistants), release and QA, and Google Cloud and Linux operations. He is fluent in Claude Code and OpenAI Codex CLI, orchestrates multiple agents, and devised his own agentic delivery methodology, used at Mirai and published in his own version at github.com/lualducor/metodology.",
+        "es": "Luis Alberto Duarte Cortes es ingeniero de automatización con IA y operaciones técnicas en Bogotá, Colombia, y trabaja de forma remota con husos horarios de EE. UU. y LATAM. Entrega software dirigiendo agentes de IA de programación y verificando lo que producen: los agentes de IA escriben la mayor parte del código; él responde por la especificación, las decisiones, la verificación y el resultado. Sus habilidades cubren entrega con IA (Claude Code, OpenAI Codex CLI, Gemini, herramientas MCP), automatización (n8n, APIs REST, webhooks, asistentes de IA en WhatsApp), releases y QA, y operación en Google Cloud y Linux. Usa Claude Code y OpenAI Codex CLI con fluidez, orquesta varios agentes y diseñó su propia metodología de entrega con agentes, usada en Mirai y publicada en su versión propia en github.com/lualducor/metodology."
+      }
     },
     {
-      "question": "Is Luis Alberto Duarte Cortés available for remote work?",
-      "answer": "Yes. Luis is open to full-time remote roles at AI-native companies, with particular interest in Solutions Engineering and Forward-Deployed Engineering positions. He is based in Bogotá, Colombia (UTC-5), with natural overlap across US Eastern and European morning hours. He holds an IELTS Academic 7.0 (C1 English) and communicates daily in English."
+      "question": {
+        "en": "Is Luis Alberto Duarte Cortes available for remote work?",
+        "es": "¿Luis Alberto Duarte Cortes está disponible para trabajo remoto?"
+      },
+      "answer": {
+        "en": "Yes. Actively looking for a full-time remote role in AI automation, or in technical support or operations. Startups that build with AI agents especially. Also: AI assistants for small businesses, and agent setup for small dev teams. He is based in Bogotá, Colombia (UTC-5), works across US and LATAM time zones, and holds IELTS Academic 7.0 (English C1).",
+        "es": "Sí. Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones. Sobre todo en startups que construyen con agentes de IA. También: asistentes de IA para pequeños negocios y configuración de agentes para equipos de desarrollo pequeños. Vive en Bogotá, Colombia (UTC-5), trabaja con husos horarios de EE. UU. y LATAM y tiene IELTS Academic 7.0 (inglés C1)."
+      }
     },
     {
-      "question": "What is the LuchoLabs meritorious thesis project?",
-      "answer": "Luis's undergraduate thesis at Universidad ECCI was a real-time captioning system for hearing-impaired university students. Built across 2022–2023 and completed before his 2024 graduation, the system generates live subtitles from a lecturer's voice directly to a student's screen and stores a full session transcript for later review. It runs entirely on open-source software with no licensing cost. The thesis received a Meritorious distinction and has been adopted by two Colombian academic institutions: SENA Regional Amazonas and Universidad ECCI."
+      "question": {
+        "en": "What was Luis's meritorious thesis?",
+        "es": "¿Cuál fue la tesis meritoria de Luis?"
+      },
+      "answer": {
+        "en": "Captioning Lectures, his Systems Engineering thesis at Universidad ECCI (2022–2023): a live-captioning proof of concept for students with hearing loss. He integrated open-source speech recognition (Mozilla DeepSpeech) with Node.js and NGINX into a working website and documented it. It was awarded a meritorious thesis (Mención de Honor). SENA Regional Amazonas adopted the thesis and used the documentation to build its own tool (Adoption Certificate No. 0001-2024).",
+        "es": "Subtitulando clases, su tesis de Ingeniería de Sistemas en la Universidad ECCI (2022–2023): una prueba de concepto de subtitulado en vivo para estudiantes con pérdida auditiva. Integró reconocimiento de voz de código abierto (Mozilla DeepSpeech) con Node.js y NGINX en un sitio web funcional y lo documentó. Recibió mención de tesis meritoria (Mención de Honor). El SENA Regional Amazonas adoptó la tesis y usó la documentación para construir su propia herramienta (Certificado de Adopción No. 0001-2024)."
+      }
     },
     {
-      "question": "What speaking topics does Luis cover?",
-      "answer": "Luis speaks on AI infrastructure, cybersecurity in the era of agentic AI systems, and prompt injection defense. He served as a panelist at the AI & Cybersecurity Forum in Bogotá in May 2026, where the panel covered agent models, emerging threats, and where engineering teams should concentrate mitigation effort as AI autonomy increases. He is available for talks, panels, and podcasts on AI security and infrastructure."
+      "question": {
+        "en": "Where has Luis spoken?",
+        "es": "¿Dónde ha dado charlas Luis?"
+      },
+      "answer": {
+        "en": "Luis gave a lightning talk at AI Tinkerers Bogotá (May 2026), was a panelist at the AI & Cybersecurity Forum Bogotá (May 2026) and the Cybersecurity Forum Bogotá (2025), and spoke at the II Jornada de Redes y Seguridad Informática (ECCISEC).",
+        "es": "Luis dio una charla relámpago en AI Tinkerers Bogotá (mayo de 2026), fue panelista en el AI & Cybersecurity Forum Bogotá (mayo de 2026) y en el Cybersecurity Forum Bogotá (2025), y fue ponente en la II Jornada de Redes y Seguridad Informática (ECCISEC)."
+      }
     },
     {
-      "question": "What is Boveda and why does it matter?",
-      "answer": "Boveda is a local-first personal finance dashboard built for Colombian bank accounts. Colombian banks don't expose transaction APIs, so most budgeting tools require users to share banking credentials with a third party. Boveda parses statement exports directly from Bancolombia, Nequi, and Daviplata, extracts structured transaction data using rule-based parsers, and stores everything locally in SQLite — no cloud sync, no credential exposure. It matters because financial data privacy should be the default, not a premium feature."
+      "question": {
+        "en": "What does LuchoLabs build for small businesses?",
+        "es": "¿Qué construye LuchoLabs para pequeños negocios?"
+      },
+      "answer": {
+        "en": "LuchoLabs is Luis's independent studio for AI assistants and automation for small businesses. Its paying client is Reserva Natural Fute, a bird reserve: Luis built and sold it a WhatsApp AI assistant and maintains it for a monthly fee. The assistant answers from a knowledge base he curated (227 bird species, opening rules, booking steps) and passes to staff what it cannot answer. It ran its test phase with the owner and is paused while the road to the reserve is closed; it resumes in January 2027, before it opens to visitors.",
+        "es": "LuchoLabs es el estudio independiente de Luis para asistentes de IA y automatización para pequeños negocios. Su cliente que paga es la Reserva Natural Fute, una reserva de aves: Luis le construyó y vendió un asistente de IA en WhatsApp y lo mantiene por una tarifa mensual. El asistente responde desde una base de conocimiento que él curó (227 especies de aves, reglas de visita, pasos de reserva) y le pasa al personal lo que no puede responder. Hizo su fase de prueba con la persona dueña de la reserva y está en pausa mientras la vía a la reserva está cerrada; se reanuda en enero de 2027, antes de abrirse a los visitantes."
+      }
     },
     {
-      "question": "How do I hire Luis for a project?",
-      "answer": "Reach out via email at lualducor@gmail.com or through LinkedIn. Luis is open to full-time remote Solutions Engineering and Forward-Deployed Engineering roles at AI-native companies. For speaking engagements, panels, or podcasts on AI security, use the same contact channels. Selective freelance work is considered for well-scoped automation and API integration projects."
+      "question": {
+        "en": "How do I contact Luis about a role or a project?",
+        "es": "¿Cómo contacto a Luis por un rol o un proyecto?"
+      },
+      "answer": {
+        "en": "Write to lualducor@gmail.com or reach out on LinkedIn (linkedin.com/in/lualducor). Actively looking for a full-time remote role in AI automation, or in technical support or operations. Startups that build with AI agents especially. Also: AI assistants for small businesses, and agent setup for small dev teams. For talks and panels, use the same channels.",
+        "es": "Escribe a lualducor@gmail.com o contáctalo por LinkedIn (linkedin.com/in/lualducor). Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones. Sobre todo en startups que construyen con agentes de IA. También: asistentes de IA para pequeños negocios y configuración de agentes para equipos de desarrollo pequeños. Para charlas y paneles, usa los mismos canales."
+      }
     }
   ],
   "urlNamespaces": {
     "services": {
       "title": "Services",
-      "tagline": "",
+      "tagline": "Two offers from LuchoLabs: a WhatsApp assistant for reserves, lodges and tour operators, and AI coding agents set up for small dev teams.",
       "body": ""
     },
     "case-studies": {
@@ -814,7 +1123,7 @@
     },
     "/services": {
       "title": "Services",
-      "description": ""
+      "description": "A WhatsApp assistant for reserves, lodges and tour operators, and AI coding agents set up for small dev teams. Price on request."
     },
     "/case-studies": {
       "title": "Case Studies",
@@ -892,43 +1201,26 @@
     ]
   },
   "now": {
-    "updated": "2026-06-11",
+    "updated": "2026-12-15",
     "intro": {
       "en": "What I'm actually working on right now — updated when reality changes, not on a schedule.",
       "es": "En qué estoy trabajando ahora mismo — se actualiza cuando la realidad cambia, no por calendario."
     },
     "focus": [
       {
-        "en": "Boveda — backend complete, building the React dashboard next",
-        "es": "Boveda — backend terminado, ahora viene el dashboard en React"
+        "en": "cameIAndo — building now, until January 2027: the sourcer runs daily; the web app is designed, not built",
+        "es": "cameIAndo — en construcción ahora, hasta enero de 2027: el buscador de vacantes corre a diario; la aplicación web está diseñada, no construida"
       },
       {
-        "en": "Shipping the lucholabs.dev restructure: lab deck, talks, bilingual SEO",
-        "es": "Lanzando la reestructura de lucholabs.dev: lab deck, charlas, SEO bilingüe"
+        "en": "WhatsApp assistant for Reserva Natural Fute — test phase done; paused while the road to the reserve is closed, resumes in January 2027",
+        "es": "Asistente de WhatsApp para la Reserva Natural Fute — fase de prueba hecha; en pausa mientras la vía a la reserva está cerrada, se reanuda en enero de 2027"
       },
       {
-        "en": "Anti-Phishing Shield — design stage: spec written, build not started",
-        "es": "Anti-Phishing Shield — etapa de diseño: spec escrita, desarrollo sin iniciar"
-      },
-      {
-        "en": "Automation work for clients — agent pipelines and API integrations",
-        "es": "Automatización para clientes — pipelines de agentes e integraciones de API"
+        "en": "Actively looking for a full-time remote role in AI automation, or in technical support or operations",
+        "es": "Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones"
       }
     ],
-    "next": [
-      {
-        "en": "First cornerstone blog post — the Boveda build log",
-        "es": "Primer artículo pilar del blog — la bitácora de construcción de Boveda"
-      },
-      {
-        "en": "SUPERFARM node: offline-first farm intelligence infrastructure",
-        "es": "Nodo SUPERFARM: infraestructura de inteligencia agrícola offline-first"
-      },
-      {
-        "en": "Open services page once the first case study is documented",
-        "es": "Abrir la página de servicios cuando el primer caso de estudio esté documentado"
-      }
-    ]
+    "next": []
   },
   "uses": {
     "intro": {
@@ -960,8 +1252,8 @@
           {
             "name": "Python + FastAPI",
             "note": {
-              "en": "Backend of choice — Boveda runs on it",
-              "es": "Mi backend de cabecera — Boveda corre sobre esto"
+              "en": "Backends I specify and review with AI assistance",
+              "es": "Backends que especifico y reviso con ayuda de IA"
             }
           },
           {
@@ -1049,8 +1341,153 @@
   },
   "printCv": {
     "summary": {
-      "en": "Systems Engineer in Bogotá building AI systems, automation pipelines, and API integrations. Local-first by conviction. Open to remote Solutions / Forward-Deployed Engineer roles.",
-      "es": "Ingeniero de Sistemas en Bogotá: sistemas de IA, pipelines de automatización e integraciones de API. Local-first por convicción. Abierto a roles remotos de Solutions / Forward-Deployed Engineer."
+      "en": "AI Automation & Technical Operations Engineer in Bogotá, Colombia, working remotely. I deliver software by directing AI coding agents and verifying what they produce: AI agents write most of the code; I am responsible for the specification, the decisions, the verification and the result. Fluent in Claude Code and Codex; I orchestrate agents with a methodology I devised (github.com/lualducor/metodology). Actively looking for a full-time remote role, startups that build with AI agents especially.",
+      "es": "Ingeniero de automatización con IA y operaciones técnicas en Bogotá, Colombia, con trabajo remoto. Entrego software dirigiendo agentes de IA de programación y verificando lo que producen: los agentes de IA escriben la mayor parte del código; yo respondo por la especificación, las decisiones, la verificación y el resultado. Uso Claude Code y Codex con fluidez; orquesto agentes con una metodología propia (github.com/lualducor/metodology). Busco activamente un rol remoto de tiempo completo, sobre todo en startups que construyen con agentes de IA."
+    }
+  },
+  "servicesPage": {
+    "published": true,
+    "slots": {
+      "heading": {
+        "en": "Services",
+        "es": "Servicios"
+      },
+      "intro": {
+        "en": "Two offers from LuchoLabs. Price on request: write to lualducor@gmail.com or on LinkedIn (linkedin.com/in/lualducor).",
+        "es": "Dos ofertas de LuchoLabs. Precio a convenir: escribe a lualducor@gmail.com o por LinkedIn (linkedin.com/in/lualducor)."
+      },
+      "offers": [
+        {
+          "title": {
+            "en": "WhatsApp assistant for reserves, lodges and tour operators",
+            "es": "Asistente de WhatsApp para reservas, hospedajes y operadores"
+          },
+          "description": {
+            "en": "Your visitors ask the same things every day: opening hours, prices, how to book, what they can see. You or your team answer by hand, at any hour.",
+            "es": "Sus visitantes preguntan lo mismo todos los días: horarios, precios, cómo reservar, qué se puede ver. Usted o su equipo responden a mano, a cualquier hora."
+          },
+          "items": [
+            {
+              "en": "It answers on WhatsApp with your business's information, in Spanish, and in English if your visitors need it.",
+              "es": "Responde en WhatsApp con la información de su negocio, en español, y en inglés si sus visitantes lo necesitan."
+            },
+            {
+              "en": "It follows your fixed rules: closing days, prices, booking conditions. It does not improvise on those rules.",
+              "es": "Respeta sus reglas fijas: días de cierre, precios, condiciones de reserva. Sobre esas reglas no improvisa."
+            },
+            {
+              "en": "When it does not know, it passes the conversation to a person on your team.",
+              "es": "Cuando no sabe, pasa la conversación a una persona de su equipo."
+            },
+            {
+              "en": "You decide when it opens to the public: first you test it with your own numbers.",
+              "es": "Usted decide cuándo se abre al público: primero lo prueba con sus propios números."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "AI coding agents, set up so your team stays in control",
+            "es": "Agentes de programación con IA, configurados para que su equipo mantenga el control"
+          },
+          "description": {
+            "en": "Your developers already use Claude Code, Codex or Cursor. Each one uses it differently, the bill grows, and nobody is sure what was reviewed. What I set up, in one week, for a team of two to ten, built fresh in your team's repository:",
+            "es": "Sus desarrolladores ya usan Claude Code, Codex o Cursor. Cada uno a su manera, la cuenta crece y nadie sabe con certeza qué se revisó. Qué dejo instalado, en una semana, para un equipo de dos a diez personas, construido desde cero en el repositorio de su equipo:"
+          },
+          "items": [
+            {
+              "en": "Which model does which work: a capable model plans and reviews, cheaper models do routine tasks, with a rule for when a task moves up.",
+              "es": "Qué modelo hace qué: un modelo capaz planea y revisa, modelos más baratos hacen lo rutinario, con una regla para escalar."
+            },
+            {
+              "en": "Cost limits and a view of what the team spends.",
+              "es": "Límites de costo y visibilidad del gasto del equipo."
+            },
+            {
+              "en": "Shared instructions and skills in the repository, so every developer's agent follows the same rules.",
+              "es": "Instrucciones y skills compartidas en el repositorio, para que todos los agentes sigan las mismas reglas."
+            },
+            {
+              "en": "A review rule: who or what checks agent-written code before it merges, and a hand test before release.",
+              "es": "Una regla de revisión antes de fusionar código escrito por agentes, y una prueba manual antes de publicar."
+            },
+            {
+              "en": "Handoff notes, so work survives a full context window or a new session.",
+              "es": "Notas de relevo, para que el trabajo no se pierda al cambiar de sesión."
+            },
+            {
+              "en": "A one-hour session with the team, and a written guide they keep.",
+              "es": "Una sesión de una hora con el equipo y una guía escrita."
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "WhatsApp assistant: how we work",
+            "es": "Asistente de WhatsApp: cómo trabajamos"
+          },
+          "body": [
+            {
+              "en": "1. You give me your frequent questions, rules and prices (a 45-minute call).",
+              "es": "1. Usted me entrega sus preguntas frecuentes, reglas y precios (una llamada de 45 minutos)."
+            },
+            {
+              "en": "2. Within a week the assistant is working in test mode.",
+              "es": "2. En una semana tiene el asistente funcionando en modo de prueba."
+            },
+            {
+              "en": "3. We test it together for two to four weeks, and I tune it with the real conversations.",
+              "es": "3. Lo probamos juntos entre dos y cuatro semanas y lo ajusto con las conversaciones reales."
+            },
+            {
+              "en": "4. When you are satisfied, it opens to visitors.",
+              "es": "4. Cuando usted esté conforme, se abre a los visitantes."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "WhatsApp assistant: what the monthly fee covers",
+            "es": "Asistente de WhatsApp: qué incluye la mensualidad"
+          },
+          "body": {
+            "en": "Server, AI model usage, updates to your information, and tuning. The first test month has no lock-in.",
+            "es": "Servidor, uso del modelo de IA, actualizaciones de su información y ajustes. Primer mes de prueba sin permanencia."
+          }
+        },
+        {
+          "heading": {
+            "en": "Case: Reserva Natural Fute",
+            "es": "Caso: Reserva Natural Fute"
+          },
+          "body": {
+            "en": "An assistant with the reserve's rules and a guide to 227 bird species. It is paused until January 2027 while the road to the reserve is closed.",
+            "es": "Asistente con las reglas de la reserva y una guía de 227 especies de aves. Está en pausa hasta enero de 2027 mientras la vía a la reserva está cerrada."
+          }
+        },
+        {
+          "heading": {
+            "en": "Agent setup: where this comes from",
+            "es": "Configuración de agentes: de dónde sale esto"
+          },
+          "body": {
+            "en": "For four months I ran the engineering of an AI startup this way, directing coding agents every day. I know where they fail because I watched them fail.",
+            "es": "Durante cuatro meses dirigí así la ingeniería de una startup de IA, con agentes de programación todos los días. Sé dónde fallan porque los vi fallar."
+          }
+        },
+        {
+          "heading": {
+            "en": "Price",
+            "es": "Precio"
+          },
+          "body": {
+            "en": "Price on request. Write to lualducor@gmail.com or reach out on LinkedIn (linkedin.com/in/lualducor).",
+            "es": "Precio a convenir. Escribe a lualducor@gmail.com o contáctame por LinkedIn (linkedin.com/in/lualducor)."
+          }
+        }
+      ]
     }
   }
 }
