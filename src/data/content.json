@@ -839,7 +839,16 @@
         "es": "Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones"
       }
     ],
-    "next": [],
+    "next": [
+      {
+        "en": "January 2027 — resume the WhatsApp assistant at Reserva Natural Fute when the road reopens, before it opens to visitors",
+        "es": "Enero de 2027 — reanudar el asistente de WhatsApp de la Reserva Natural Fute cuando reabra la vía, antes de abrirlo a los visitantes"
+      },
+      {
+        "en": "cameIAndo web app — designed; I build it after the sourcer and the daily list are solid",
+        "es": "Aplicación web de cameIAndo — diseñada; la construyo cuando el buscador y la lista diaria estén firmes"
+      }
+    ],
     "recentCommits": []
   },
   "contact": [
@@ -1220,7 +1229,16 @@
         "es": "Busco activamente un rol remoto de tiempo completo en automatización con IA, o en soporte técnico u operaciones"
       }
     ],
-    "next": []
+    "next": [
+      {
+        "en": "January 2027 — resume the WhatsApp assistant at Reserva Natural Fute when the road reopens, before it opens to visitors",
+        "es": "Enero de 2027 — reanudar el asistente de WhatsApp de la Reserva Natural Fute cuando reabra la vía, antes de abrirlo a los visitantes"
+      },
+      {
+        "en": "cameIAndo web app — designed; I build it after the sourcer and the daily list are solid",
+        "es": "Aplicación web de cameIAndo — diseñada; la construyo cuando el buscador y la lista diaria estén firmes"
+      }
+    ]
   },
   "uses": {
     "intro": {
@@ -1489,5 +1507,84 @@
         }
       ]
     }
+  },
+  "caseStudiesPage": {
+    "published": true,
+    "heading": {
+      "en": "Case studies",
+      "es": "Casos de estudio"
+    },
+    "intro": {
+      "en": "Work I can document end to end: the problem, what I built, and what came of it.",
+      "es": "Trabajo que puedo documentar de principio a fin: el problema, lo que construí y lo que resultó."
+    },
+    "entries": [
+      {
+        "slug": "live-captions-thesis",
+        "published": true,
+        "title": {
+          "en": "Live captions for students with hearing loss",
+          "es": "Subtítulos en vivo para estudiantes con pérdida auditiva"
+        },
+        "summary": {
+          "en": "My thesis at Universidad ECCI: a working proof of concept that turns a lecturer's speech into text on screen as they speak.",
+          "es": "Mi tesis en la Universidad ECCI: una prueba de concepto funcional que convierte la voz de un docente en texto en pantalla mientras habla."
+        },
+        "sections": [
+          {
+            "heading": {
+              "en": "The problem",
+              "es": "El problema"
+            },
+            "body": {
+              "en": "Students with hearing loss cannot follow a spoken lecture without support.",
+              "es": "Los estudiantes con pérdida auditiva no pueden seguir una clase hablada sin apoyo."
+            }
+          },
+          {
+            "heading": {
+              "en": "What I built",
+              "es": "Lo que construí"
+            },
+            "body": [
+              {
+                "en": "As my thesis for the B.Eng. in Systems Engineering at Universidad ECCI, I built a working proof of concept: a website that turns a lecturer's speech into text on screen as they speak.",
+                "es": "Como tesis de Ingeniería de Sistemas en la Universidad ECCI, construí una prueba de concepto funcional: un sitio web que convierte la voz de un docente en texto en pantalla mientras habla."
+              },
+              {
+                "en": "I did not write the speech recognition. I took open-source parts (Mozilla DeepSpeech for recognition, Node.js, NGINX), found a way to make them work together, and documented and referenced all of it.",
+                "es": "No escribí el reconocimiento de voz. Tomé componentes de código abierto (Mozilla DeepSpeech para el reconocimiento, Node.js, NGINX), encontré la forma de hacerlos funcionar juntos, y documenté y referencié todo."
+              }
+            ]
+          },
+          {
+            "heading": {
+              "en": "The result",
+              "es": "El resultado"
+            },
+            "body": [
+              {
+                "en": "The university awarded it a meritorious thesis (Mención de Honor).",
+                "es": "La universidad le otorgó mención de tesis meritoria (Mención de Honor)."
+              },
+              {
+                "en": "SENA Regional Amazonas, part of Colombia's national training service, adopted the thesis and used the documentation to build its own tool (Adoption Certificate No. 0001-2024). I do not know whether it is still in use.",
+                "es": "El SENA Regional Amazonas, parte del servicio nacional de aprendizaje de Colombia, adoptó la tesis y usó la documentación para construir su propia herramienta (Certificado de Adopción No. 0001-2024). No sé si todavía está en uso."
+              }
+            ]
+          },
+          {
+            "heading": {
+              "en": "Why I still show it",
+              "es": "Por qué lo sigo mostrando"
+            },
+            "body": {
+              "en": "It is integration work, which is what I do best: I made existing parts solve a real problem, and I wrote it down well enough for a public institution to build on it.",
+              "es": "Es trabajo de integración, que es lo que mejor hago: hice que componentes existentes resolvieran un problema real, y lo documenté lo bastante bien para que una institución pública construyera sobre eso."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

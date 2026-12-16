@@ -1,6 +1,6 @@
-import { useLocation } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { thesis } from '../data/resume'
-import { getLocaleFromPath, t } from '../lib/locale'
+import { getLocaleFromPath, localePrefix, t } from '../lib/locale'
 
 export default function ThesisSection() {
   const location = useLocation()
@@ -98,8 +98,19 @@ export default function ThesisSection() {
         ))}
       </div>
 
-      {(thesis.publicationUrl !== undefined || thesis.repoUrl !== undefined) && (
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', marginTop: '20px' }}>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', marginTop: '20px' }}>
+          <Link
+            to={`${localePrefix(locale)}/case-studies/live-captions-thesis`}
+            style={{
+              display: 'inline-block',
+              fontSize: '13px',
+              fontFamily: 'ui-monospace, monospace',
+              color: '#22c55e',
+              textDecoration: 'none',
+            }}
+          >
+            {locale === 'es' ? 'Leer el caso de estudio →' : 'Read the case study →'}
+          </Link>
           {thesis.publicationUrl !== undefined && (
             <a
               href={thesis.publicationUrl}
@@ -132,8 +143,7 @@ export default function ThesisSection() {
               {locale === 'es' ? 'Ver repositorio →' : 'View Repo →'}
             </a>
           )}
-        </div>
-      )}
+      </div>
     </section>
   )
 }

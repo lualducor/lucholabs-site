@@ -26,6 +26,9 @@ const posts = JSON.parse(readFileSync(postsIndexPath, 'utf-8'))
   .filter(post => !post.frontmatter.draft)
 const tags = [...new Set(posts.flatMap(post => post.frontmatter.tags ?? []))].sort()
 const talks = contentJson.talks ?? []
+const publishedCaseStudies = contentJson.caseStudiesPage?.published
+  ? (contentJson.caseStudiesPage.entries ?? []).filter(entry => entry.published)
+  : []
 const prerenderedRoutes = new Set([
   '/',
   '/blog',
@@ -38,6 +41,8 @@ const prerenderedRoutes = new Set([
   '/print',
   '/es/print',
   ...(contentJson.servicesPage?.published ? ['/services', '/es/services'] : []),
+  ...(contentJson.caseStudiesPage?.published ? ['/case-studies', '/es/case-studies'] : []),
+  ...publishedCaseStudies.flatMap(entry => [`/case-studies/${entry.slug}`, `/es/case-studies/${entry.slug}`]),
   ...posts.map(post => `/blog/${post.slug}`),
   ...tags.map(tag => `/blog/tag/${encodeURIComponent(tag)}`),
   ...talks.flatMap(talk => [
@@ -329,7 +334,9 @@ function injectJsonLd(html, jsonLdObjects) {
 function injectAppHtml(html, appHtml) {
   const preloadPattern = /<link rel="preload"[^>]*>/g
   const preloadLinks = appHtml.match(preloadPattern) ?? []
-  const appMarkup = appHtml.replace(preloadPattern, '')
+  // React 19 hoists page <title>/<meta> to the front of renderToString output. The client
+  // hoists them into <head>, so leaving them in #root breaks hydration; injectMetadata sets the head copies.
+  const appMarkup = appHtml.replace(preloadPattern, '').replace(/^(?:<title>[^<]*<\/title>|<meta [^>]*\/?>)+/, '')
   const htmlWithPreloads = preloadLinks.length > 0
     ? html.replace('</head>', `    ${preloadLinks.join('\n    ')}\n  </head>`)
     : html
@@ -545,15 +552,28 @@ for (const locale of ['en', 'es']) {
   })
 
   renderRoute(`${prefix}/case-studies`, resolve(distDir, ...(locale === 'es' ? ['es'] : []), 'case-studies', 'index.html'), {
-    title: locale === 'es' ? 'Casos de estudio — LuchoLabs' : 'Case Studies — LuchoLabs',
-    description: locale === 'es'
-      ? 'Casos de estudio de ingeniería — en documentación.'
-      : 'Engineering case studies — being documented.',
+    title: locale === 'es' ? 'Casos de estudio — LuchoLabs' : 'Case studies — LuchoLabs',
+    description: caseStudiesPublished
+      ? pickLocale(contentJson.caseStudiesPage.intro, locale)
+      : locale === 'es'
+        ? 'Casos de estudio de ingeniería — en documentación.'
+        : 'Engineering case studies — being documented.',
     canonical: `${SITE_URL}${prefix}/case-studies`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: 'website',
     noindex: !caseStudiesPublished,
   })
+
+  for (const entry of publishedCaseStudies) {
+    const path = `${prefix}/case-studies/${entry.slug}`
+    renderRoute(path, resolve(distDir, ...(locale === 'es' ? ['es'] : []), 'case-studies', entry.slug, 'index.html'), {
+      title: `${pickLocale(entry.title, locale)} — LuchoLabs`,
+      description: pickLocale(entry.summary, locale),
+      canonical: `${SITE_URL}${path}`,
+      ogImage: DEFAULT_OG_IMAGE,
+      ogType: 'article',
+    })
+  }
 }
 
 rmSync(ssrDir, { recursive: true, force: true })

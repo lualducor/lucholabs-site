@@ -206,11 +206,7 @@ export function TalkPage() {
               <h2 data-reveal style={sectionTitleStyle}>{locale === 'es' ? 'Grabación' : 'Recording'}</h2>
               <div style={cardChromeStyle}>
                 <p style={{ ...paragraphStyle, fontSize: '14px', margin: 0 }}>
-                  {locale === 'es' ? 'Subida de la grabación en curso. Vuelve más tarde, o ' : 'Recording upload in progress. Check back shortly, or '}
-                  <Link to={`${localePrefix(locale)}/blog`} style={{ color: 'rgba(134,239,172,0.92)' }}>
-                    {locale === 'es' ? 'lee el resumen' : 'read the recap'}
-                  </Link>{' '}
-                  {locale === 'es' ? 'cuando aparezca en el blog.' : 'when it lands on the blog.'}
+                  {locale === 'es' ? 'No hay grabación publicada de esta charla.' : 'No recording is published for this talk.'}
                 </p>
               </div>
             </section>

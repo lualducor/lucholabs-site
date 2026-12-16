@@ -35,7 +35,15 @@ const routes = [
   { url: '/print', lastmod: siteLastmod },
   { url: '/es/print', lastmod: siteLastmod },
   ...(contentJson.servicesPage?.published ? [{ url: '/services', lastmod: siteLastmod }, { url: '/es/services', lastmod: siteLastmod }] : []),
-  // /case-studies stays out until its content.json published flag flips (it prerenders noindexed).
+  // Unpublished case studies prerender noindexed and stay out of the sitemap.
+  ...(contentJson.caseStudiesPage?.published ? [
+    { url: '/case-studies', lastmod: siteLastmod },
+    { url: '/es/case-studies', lastmod: siteLastmod },
+    ...contentJson.caseStudiesPage.entries.filter(entry => entry.published).flatMap(entry => [
+      { url: `/case-studies/${entry.slug}`, lastmod: siteLastmod },
+      { url: `/es/case-studies/${entry.slug}`, lastmod: siteLastmod },
+    ]),
+  ] : []),
   { url: '/lab', lastmod: siteLastmod },
   { url: '/es/lab', lastmod: siteLastmod },
   ...(contentJson.talks ?? []).flatMap(talk => ([
