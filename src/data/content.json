@@ -1552,8 +1552,8 @@
                 "es": "Como tesis de Ingeniería de Sistemas en la Universidad ECCI, construí una prueba de concepto funcional: un sitio web que convierte la voz de un docente en texto en pantalla mientras habla."
               },
               {
-                "en": "I did not write the speech recognition. I took open-source parts (Mozilla DeepSpeech for recognition, Node.js, NGINX), found a way to make them work together, and documented and referenced all of it.",
-                "es": "No escribí el reconocimiento de voz. Tomé componentes de código abierto (Mozilla DeepSpeech para el reconocimiento, Node.js, NGINX), encontré la forma de hacerlos funcionar juntos, y documenté y referencié todo."
+                "en": "I took open-source parts (Mozilla DeepSpeech for recognition, Node.js, NGINX), found a way to make them work together, and documented and referenced all of it.",
+                "es": "Tomé componentes de código abierto (Mozilla DeepSpeech para el reconocimiento, Node.js, NGINX), encontré la forma de hacerlos funcionar juntos, y documenté y referencié todo."
               }
             ]
           },
@@ -1568,8 +1568,8 @@
                 "es": "La universidad le otorgó mención de tesis meritoria (Mención de Honor)."
               },
               {
-                "en": "SENA Regional Amazonas, part of Colombia's national training service, adopted the thesis and used the documentation to build its own tool (Adoption Certificate No. 0001-2024). I do not know whether it is still in use.",
-                "es": "El SENA Regional Amazonas, parte del servicio nacional de aprendizaje de Colombia, adoptó la tesis y usó la documentación para construir su propia herramienta (Certificado de Adopción No. 0001-2024). No sé si todavía está en uso."
+                "en": "SENA Regional Amazonas, part of Colombia's national training service, adopted the thesis and used the documentation to build its own tool (Adoption Certificate No. 0001-2024).",
+                "es": "El SENA Regional Amazonas, parte del servicio nacional de aprendizaje de Colombia, adoptó la tesis y usó la documentación para construir su propia herramienta (Certificado de Adopción No. 0001-2024)."
               }
             ]
           },
