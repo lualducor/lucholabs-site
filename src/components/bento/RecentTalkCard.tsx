@@ -10,7 +10,7 @@ export default function RecentTalkCard() {
   if (!talk) return null
 
   const inner = (
-    <div data-reveal style={{
+    <div style={{
       ...card,
       border: '1px solid rgba(255,255,255,0.05)',
       gap: '12px',
@@ -27,7 +27,7 @@ export default function RecentTalkCard() {
       <p style={{ fontSize: '14px', color: 'rgba(255,255,255,0.7)', fontWeight: 600, margin: 0, lineHeight: 1.4 }}>
         {talk.event} · {talk.location}
       </p>
-      <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.4)', lineHeight: 1.6, margin: 0 }}>
+      <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.6)', lineHeight: 1.6, margin: 0 }}>
         {t(talk.topic, locale)}
       </p>
     </div>

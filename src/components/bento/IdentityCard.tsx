@@ -11,7 +11,7 @@ export default function IdentityCard({ locale }: IdentityCardProps) {
   const webpSrc = imageSrc.replace(/\.jpe?g$/, '.webp')
 
   return (
-    <aside className="card bento-card bento-identity" data-reveal>
+    <aside className="card bento-card bento-identity">
       <picture>
         <source srcSet={webpSrc} type="image/webp" />
         <img

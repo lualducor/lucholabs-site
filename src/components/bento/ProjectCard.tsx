@@ -12,7 +12,7 @@ export default function ProjectCard({ project, index, locale }: ProjectCardProps
   const isSpanish = locale === 'es'
 
   return (
-    <section className="card bento-card bento-project" data-reveal>
+    <section className="card bento-card bento-project">
       <span className="bento-label">
         {isSpanish ? 'Proyecto' : 'Project'} · {String(index).padStart(2, '0')}
       </span>

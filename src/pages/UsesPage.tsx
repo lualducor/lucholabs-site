@@ -68,13 +68,13 @@ export function UsesPage() {
       <main className="min-h-screen overflow-hidden bg-[#0a0a0a] px-6 pb-24 pt-36 text-white">
         <div className="relative mx-auto max-w-5xl">
           <header className="max-w-3xl border-b border-white/10 pb-12">
-            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/45">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
               {copy.label}
             </p>
             <h1 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">
               {copy.title}
             </h1>
-            <p className="mt-7 text-lg leading-8 text-white/55">
+            <p className="mt-7 text-lg leading-8 text-white/60">
               {description}
             </p>
           </header>
@@ -87,12 +87,11 @@ export function UsesPage() {
                 key={t(category.title, locale)}
               >
                 <div>
-                  <p data-reveal className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/25">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/50">
                     {copy.categoryLabel} · {String(categoryIndex + 1).padStart(2, '0')}
                   </p>
                   <h2
                     className="mt-3 text-3xl font-medium tracking-[-0.04em]"
-                    data-reveal
                     id={`uses-category-${categoryIndex}`}
                   >
                     {t(category.title, locale)}
@@ -108,7 +107,7 @@ export function UsesPage() {
                         <h3 className="font-medium tracking-[-0.02em] text-white/85">
                           {item.name}
                         </h3>
-                        <p className="text-sm leading-7 text-white/45">
+                        <p className="text-sm leading-7 text-white/50">
                           {t(item.note, locale)}
                         </p>
                         {externalUrl && (

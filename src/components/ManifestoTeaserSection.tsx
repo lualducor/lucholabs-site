@@ -72,7 +72,7 @@ export default function ManifestoTeaserSection({ manifesto }: ManifestoTeaserSec
 
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
         {citedProjects.map(projectName => (
-          <span key={projectName} translate="no" style={pill('rgba(255,255,255,0.46)')}>
+          <span key={projectName} translate="no" style={pill('rgba(255,255,255,0.5)')}>
             {projectName}
           </span>
         ))}
@@ -84,6 +84,7 @@ export default function ManifestoTeaserSection({ manifesto }: ManifestoTeaserSec
           display: 'inline-flex',
           alignItems: 'center',
           alignSelf: 'flex-start',
+          minHeight: '44px',
           padding: '8px 14px',
           borderRadius: '8px',
           border: '1px solid rgba(255,255,255,0.1)',

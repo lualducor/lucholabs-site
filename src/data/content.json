@@ -8,8 +8,8 @@
   "identity": {
     "name": "Luis Alberto Duarte Cortes",
     "title": {
-      "en": "I direct AI agents and verify what they build.",
-      "es": "Dirijo agentes de IA y verifico lo que construyen."
+      "en": "AI automation engineer. I direct AI agents and verify what they build.",
+      "es": "Ingeniero de automatización con IA. Dirijo agentes de IA y verifico lo que construyen."
     },
     "roleLine": {
       "en": "AI Automation & Technical Operations Engineer",
@@ -666,8 +666,8 @@
         "es": "Inteligencia sobre interrupciones urbanas para cortes de servicios en Bogotá."
       },
       "labDescription": {
-        "en": "WhatsApp-first infrastructure intelligence for utility outages (water/electricity/gas) in Bogotá. Real communication problem; the gap is real. The distribution problem killed it: getting users to install a WhatsApp bot before they need it — not after their water cuts out — requires sustained marketing that wasn't justified by the project's scope. Archived as a validated insight, not a failure of execution.",
-        "es": "Inteligencia de infraestructura WhatsApp-first para cortes de servicios (agua/luz/gas) en Bogotá. Problema de comunicación real; la brecha existe. El problema de distribución lo mató: lograr que los usuarios instalen un bot de WhatsApp antes de necesitarlo — no después de quedarse sin agua — exige marketing sostenido que no se justificaba con el alcance del proyecto. Archivado como un hallazgo validado, no como un fallo de ejecución."
+        "en": "WhatsApp-first infrastructure intelligence for utility outages (water/electricity/gas) in Bogotá. Real communication problem; the gap is real. The distribution problem killed it: getting users to install a WhatsApp bot before they need it (not after their water cuts out) requires sustained marketing that wasn't justified by the project's scope. Archived as a validated insight, not a failure of execution.",
+        "es": "Inteligencia de infraestructura WhatsApp-first para cortes de servicios (agua/luz/gas) en Bogotá. Problema de comunicación real; la brecha existe. El problema de distribución lo mató: lograr que los usuarios instalen un bot de WhatsApp antes de necesitarlo (no después de quedarse sin agua) exige marketing sostenido que no se justificaba con el alcance del proyecto. Archivado como un hallazgo validado, no como un fallo de ejecución."
       },
       "labQuote": {
         "en": "Real communication problem; the gap is real. The business shape isn't.",
@@ -733,8 +733,8 @@
         "es": "Copilot de IA para firmware Klipper de impresoras 3D — muerto 2024"
       },
       "cvDescription": {
-        "en": "Klipper Copilot was an AI-assisted optimization layer for 3D printing workflows on Klipper-based printers, automating calibration suggestions and slicer parameter tuning. Killed after discovering that the target user population — advanced 3D printing enthusiasts — had already developed strong manual workflows and actively resisted automation of the tuning process. It turned out the fiddling was the hobby — automating it removed the part they enjoyed.",
-        "es": "Klipper Copilot era una capa de optimización asistida por IA para workflows de impresión 3D sobre impresoras Klipper, automatizando sugerencias de calibración y ajuste de parámetros del slicer. Muerto tras descubrir que la población objetivo — entusiastas avanzados de la impresión 3D — ya había desarrollado workflows manuales fuertes y se resistía activamente a automatizar el proceso de tuning. El problema existía; la disposición a delegarlo no."
+        "en": "Klipper Copilot was an AI-assisted optimization layer for 3D printing workflows on Klipper-based printers, automating calibration suggestions and slicer parameter tuning. Killed after discovering that the target user population (advanced 3D printing enthusiasts) had already developed strong manual workflows and actively resisted automation of the tuning process. It turned out the fiddling was the hobby: automating it removed the part they enjoyed.",
+        "es": "Klipper Copilot era una capa de optimización asistida por IA para workflows de impresión 3D sobre impresoras Klipper, automatizando sugerencias de calibración y ajuste de parámetros del slicer. Muerto tras descubrir que la población objetivo (entusiastas avanzados de la impresión 3D) ya había desarrollado workflows manuales fuertes y se resistía activamente a automatizar el proceso de tuning. El problema existía; la disposición a delegarlo no."
       },
       "labTagline": {
         "en": "3D-printing AI copilot for Klipper firmware.",
@@ -1367,8 +1367,8 @@
     "published": true,
     "slots": {
       "heading": {
-        "en": "Services",
-        "es": "Servicios"
+        "en": "Services: WhatsApp AI assistants and agent setup",
+        "es": "Servicios: asistentes de IA para WhatsApp y configuración de agentes"
       },
       "intro": {
         "en": "Two offers from LuchoLabs. Price on request: write to lualducor@gmail.com or on LinkedIn (linkedin.com/in/lualducor).",

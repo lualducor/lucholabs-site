@@ -104,6 +104,28 @@ function PageHead({
   )
 }
 
+const pillClass = 'inline-flex min-h-11 items-center rounded-full border border-[#22c55e]/25 bg-[#22c55e]/[0.06] px-5 font-mono text-xs text-[#22c55e] transition hover:border-[#22c55e]/50 hover:bg-[#22c55e]/[0.1]'
+const emailHref = source.contact.find(item => item.href.startsWith('mailto:'))?.href
+const linkedinHref = source.contact.find(item => item.label === 'LinkedIn')?.href
+
+function ContactLinks() {
+  const locale = useLocale()
+  return (
+    <div className="mt-7 flex flex-wrap gap-3">
+      {emailHref && (
+        <a className={pillClass} href={emailHref}>
+          {locale === 'es' ? 'Escribir a Luis' : 'Email Luis'} →
+        </a>
+      )}
+      {linkedinHref && (
+        <a className={pillClass} href={linkedinHref} target="_blank" rel="noopener noreferrer">
+          {locale === 'es' ? 'Mensaje por LinkedIn' : 'Message on LinkedIn'} ↗
+        </a>
+      )}
+    </div>
+  )
+}
+
 function InProgressState() {
   const locale = useLocale()
   const homeHref = `${localePrefix(locale)}/#projects`
@@ -127,17 +149,17 @@ function InProgressState() {
   return (
     <section className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1.35fr_0.65fr] lg:items-end">
       <div>
-        <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-white/45">
+        <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
           {copy.label}
         </p>
         <h1 className="max-w-3xl text-5xl font-semibold tracking-[-0.055em] text-white sm:text-7xl">
           {copy.title}
         </h1>
-        <p className="mt-7 max-w-2xl text-base leading-8 text-white/55 sm:text-lg">
+        <p className="mt-7 max-w-2xl text-base leading-8 text-white/60 sm:text-lg">
           {copy.body}
         </p>
         <Link
-          className="mt-9 inline-flex min-h-11 items-center rounded-full border border-[#22c55e]/25 bg-[#22c55e]/[0.06] px-5 font-mono text-xs text-[#22c55e] transition hover:border-[#22c55e]/50 hover:bg-[#22c55e]/[0.1]"
+          className={`mt-9 ${pillClass}`}
           to={homeHref}
         >
           {copy.cta} →
@@ -147,14 +169,14 @@ function InProgressState() {
       <div className="rounded-3xl border border-white/10 bg-white/[0.025] p-6">
         <div className="mb-6 flex items-center gap-3">
           <span className="h-2 w-2 animate-pulse rounded-full bg-[#22c55e]" />
-          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/[0.46]">
+          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/50">
             build status
           </span>
         </div>
         <ul className="space-y-4">
           {copy.status.map((item, index) => (
             <li className="flex items-center gap-3 text-sm text-white/60" key={item}>
-              <span className="font-mono text-[10px] text-white/20">0{index + 1}</span>
+              <span className="font-mono text-[10px] text-white/50">0{index + 1}</span>
               <span className="h-px flex-1 bg-white/10" />
               <span>{item}</span>
             </li>
@@ -189,17 +211,18 @@ export function ServicesPage() {
         ) : (
           <div className="mx-auto max-w-5xl">
             <header className="max-w-3xl border-b border-white/10 pb-12">
-              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/45">
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                 LuchoLabs · {locale === 'es' ? 'Servicios' : 'Services'}
               </p>
               <h1 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">
                 {heading}
               </h1>
               {slots.intro && (
-                <p className="mt-7 text-lg leading-8 text-white/55">
+                <p className="mt-7 text-lg leading-8 text-white/60">
                   {t(slots.intro, locale)}
                 </p>
               )}
+              <ContactLinks />
             </header>
 
             <section className="grid gap-5 py-12 md:grid-cols-2" aria-label={locale === 'es' ? 'Ofertas' : 'Offers'}>
@@ -207,7 +230,7 @@ export function ServicesPage() {
                 <article className="rounded-3xl border border-white/10 bg-white/[0.025] p-7" key={t(offer.title, locale)}>
                   <h2 className="text-2xl font-medium tracking-[-0.03em]">{t(offer.title, locale)}</h2>
                   {offer.description && (
-                    <p className="mt-4 leading-7 text-white/55">{t(offer.description, locale)}</p>
+                    <p className="mt-4 leading-7 text-white/60">{t(offer.description, locale)}</p>
                   )}
                   {offer.items && (
                     <ul className="mt-6 space-y-3 text-sm text-white/60">
@@ -222,7 +245,7 @@ export function ServicesPage() {
               <section className="border-t border-white/10 py-12" key={t(section.heading, locale)}>
                 <h2 className="text-3xl font-medium tracking-[-0.04em]">{t(section.heading, locale)}</h2>
                 {section.body && (
-                  <div className="mt-5 max-w-3xl space-y-4 leading-8 text-white/55">
+                  <div className="mt-5 max-w-3xl space-y-4 leading-8 text-white/60">
                     {(Array.isArray(section.body) ? section.body : [section.body]).map(paragraph => (
                       <p key={t(paragraph, locale)}>{t(paragraph, locale)}</p>
                     ))}
@@ -242,12 +265,16 @@ export function ServicesPage() {
                       <summary className="cursor-pointer list-none text-lg text-white/80">
                         {t(item.question, locale)}
                       </summary>
-                      <p className="mt-3 max-w-3xl leading-7 text-white/50">{t(item.answer, locale)}</p>
+                      <p className="mt-3 max-w-3xl leading-7 text-white/60">{t(item.answer, locale)}</p>
                     </details>
                   ))}
                 </div>
               </section>
             )}
+
+            <section className="border-t border-white/10 py-12" aria-label={locale === 'es' ? 'Contacto' : 'Contact'}>
+              <ContactLinks />
+            </section>
           </div>
         )}
       </main>

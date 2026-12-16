@@ -17,7 +17,7 @@ export default function SignalsCard({ locale }: SignalsCardProps) {
     : undefined
 
   return (
-    <section className="card bento-card bento-signals" data-reveal>
+    <section className="card bento-card bento-signals">
       <span className="bento-label">{isSpanish ? 'Charlas y señales' : 'Speaking & signals'}</span>
       {talk && (
         <div>
@@ -31,7 +31,8 @@ export default function SignalsCard({ locale }: SignalsCardProps) {
               <img
                 src={talk.photo}
                 alt={`${talk.event} · ${talk.location}`}
-                loading="lazy"
+                width={1600}
+                height={900}
               />
             </Link>
           )}

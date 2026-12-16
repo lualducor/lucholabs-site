@@ -133,7 +133,7 @@ function InProgressState() {
           <h1 className="max-w-3xl text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">
             {copy.title}
           </h1>
-          <p className="mt-7 max-w-2xl text-base leading-8 text-white/55 sm:text-lg">
+          <p className="mt-7 max-w-2xl text-base leading-8 text-white/60 sm:text-lg">
             {copy.body}
           </p>
           <Link
@@ -184,7 +184,7 @@ export function CaseStudiesIndexPage() {
                 {heading}
               </h1>
               {caseStudiesPage.intro && (
-                <p className="mt-7 text-lg leading-8 text-white/55">
+                <p className="mt-7 text-lg leading-8 text-white/60">
                   {t(caseStudiesPage.intro, locale)}
                 </p>
               )}
@@ -197,7 +197,7 @@ export function CaseStudiesIndexPage() {
                   key={entry.slug}
                   to={`${basePath}/${entry.slug}`}
                 >
-                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/30">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/50">
                     {entry.slug}
                   </p>
                   <h2 className="mt-5 text-2xl font-medium tracking-[-0.035em]">

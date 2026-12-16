@@ -6,10 +6,10 @@ export function SiteFooter() {
       borderTop: '1px solid rgba(255,255,255,0.05)',
       display: 'flex', justifyContent: 'space-between', alignItems: 'center',
     }}>
-      <span style={{ fontFamily: 'ui-monospace, monospace', fontSize: '12px', color: 'rgba(255,255,255,0.2)' }}>
+      <span style={{ fontFamily: 'ui-monospace, monospace', fontSize: '12px', color: 'rgba(255,255,255,0.5)' }}>
         lucholabs.dev
       </span>
-      <span style={{ fontFamily: 'ui-monospace, monospace', fontSize: '11px', color: 'rgba(255,255,255,0.15)' }}>
+      <span style={{ fontFamily: 'ui-monospace, monospace', fontSize: '11px', color: 'rgba(255,255,255,0.5)' }}>
         Bogotá, Colombia
       </span>
     </div>

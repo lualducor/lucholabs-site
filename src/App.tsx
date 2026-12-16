@@ -14,7 +14,6 @@ import { PrintPage } from './pages/placeholders/PrintPage'
 import { NowPage } from './pages/NowPage'
 import { UsesPage } from './pages/UsesPage'
 import { SiteFooter } from './components/SiteFooter'
-import { useRevealObserver } from './hooks/useRevealObserver'
 import { ssrBlogPostPage } from './lib/blog/ssrPage'
 import './styles/motion.css'
 
@@ -42,10 +41,13 @@ function PageviewTracker() {
 }
 
 export default function App() {
-  useRevealObserver()
   const { pathname } = useLocation()
   // Home renders the footer inside ContactSection; /print is a standalone document.
   const showFooter = !/^\/(es\/?)?$/.test(pathname) && !/^\/(es\/)?print\/?$/.test(pathname)
+  // Footer edges match each page's content column (blog 960/860, talks 860, others max-w-5xl).
+  const footerWidth = /^\/(es\/)?(blog\/(?!tag\/)[^/]+|talks\/)/.test(pathname)
+    ? 860
+    : /^\/(es\/)?blog/.test(pathname) ? 960 : 1072
 
   return (
     <div style={{ backgroundColor: '#0a0a0a', color: '#ffffff', minHeight: '100vh' }}>
@@ -81,7 +83,7 @@ export default function App() {
         </Routes>
       </div>
       {showFooter && (
-        <div style={{ maxWidth: '1120px', margin: '0 auto', padding: '0 24px 40px' }}>
+        <div style={{ maxWidth: `${footerWidth}px`, margin: '0 auto', padding: '0 24px 40px' }}>
           <SiteFooter />
         </div>
       )}

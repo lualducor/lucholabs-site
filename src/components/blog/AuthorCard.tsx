@@ -30,17 +30,17 @@ export function AuthorCard() {
           <div style={{ color: 'rgba(255,255,255,0.92)', fontWeight: 600, fontSize: '0.9rem' }}>
             Luis Alberto Duarte Cortes
           </div>
-          <div style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.8rem', marginTop: '2px' }}>
+          <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.8rem', marginTop: '2px' }}>
             {labels.role}
           </div>
-          <div style={{ color: 'rgba(255,255,255,0.3)', fontSize: '0.75rem', marginTop: '2px' }}>
+          <div style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.75rem', marginTop: '2px' }}>
             {labels.location}
           </div>
         </div>
         <Link
           to={labels.contactHref}
           style={{
-            color: 'rgba(99,102,241,0.85)',
+            color: '#22c55e',
             fontSize: '0.8rem',
             textDecoration: 'none',
             whiteSpace: 'nowrap',

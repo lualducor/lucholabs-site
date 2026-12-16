@@ -100,6 +100,9 @@ function PageHead({
   )
 }
 
+// Same pill as the services page CTA.
+const nextLinkClass = 'inline-flex min-h-11 items-center rounded-full border border-[#22c55e]/25 bg-[#22c55e]/[0.06] px-5 font-mono text-xs text-[#22c55e] transition hover:border-[#22c55e]/50 hover:bg-[#22c55e]/[0.1]'
+
 function paragraphs(value: LocaleString | LocaleString[] | undefined): LocaleString[] {
   if (!value) return []
   return Array.isArray(value) ? value : [value]
@@ -111,7 +114,7 @@ function StudySection({ section, index }: { section: CaseStudySection; index: nu
 
   return (
     <section className="grid gap-6 border-t border-white/10 py-12 md:grid-cols-[140px_1fr]">
-      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/25">
+      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/50">
         {String(index + 1).padStart(2, '0')}
       </p>
       <div>
@@ -119,7 +122,7 @@ function StudySection({ section, index }: { section: CaseStudySection; index: nu
           <h2 className="text-3xl font-medium tracking-[-0.04em]">{t(heading, locale)}</h2>
         )}
         {section.body && (
-          <div className="mt-5 max-w-3xl space-y-4 text-base leading-8 text-white/55">
+          <div className="mt-5 max-w-3xl space-y-4 text-base leading-8 text-white/60">
             {paragraphs(section.body).map(paragraph => (
               <p key={t(paragraph, locale)}>{t(paragraph, locale)}</p>
             ))}
@@ -168,17 +171,17 @@ export function CaseStudyPage() {
       <main className="scaffold-page min-h-screen bg-[#0a0a0a] text-white">
         <article className="mx-auto max-w-5xl">
           <header className="max-w-4xl pb-12">
-            <Link className="font-mono text-xs text-sky-200/65 hover:text-sky-200" to={indexHref}>
+            <Link className="inline-flex min-h-11 items-center font-mono text-xs text-sky-200/65 hover:text-sky-200" to={indexHref}>
               ← {locale === 'es' ? 'Casos de estudio' : 'Case studies'}
             </Link>
             <p className="mt-12 font-mono text-[11px] uppercase tracking-[0.18em] text-sky-300/70">
-              {entry.slug}
+              {locale === 'es' ? 'Caso de estudio' : 'Case study'}
             </p>
             <h1 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">
               {title}
             </h1>
             {entry.summary && (
-              <p className="mt-7 max-w-3xl text-lg leading-8 text-white/55">
+              <p className="mt-7 max-w-3xl text-lg leading-8 text-white/60">
                 {description}
               </p>
             )}
@@ -187,6 +190,7 @@ export function CaseStudyPage() {
           {entry.sections.map((section, index) => (
             <StudySection index={index} key={`${entry.slug}-${index}`} section={section} />
           ))}
+
 
           {entry.faq && entry.faq.length > 0 && (
             <section className="border-t border-white/10 py-12" aria-labelledby="case-study-faq">
@@ -199,12 +203,23 @@ export function CaseStudyPage() {
                     <summary className="cursor-pointer list-none text-lg text-white/80">
                       {t(item.question, locale)}
                     </summary>
-                    <p className="mt-3 max-w-3xl leading-7 text-white/50">{t(item.answer, locale)}</p>
+                    <p className="mt-3 max-w-3xl leading-7 text-white/60">{t(item.answer, locale)}</p>
                   </details>
                 ))}
               </div>
             </section>
           )}
+
+          <nav className="flex flex-wrap gap-3 border-t border-white/10 py-12" aria-label={locale === 'es' ? 'Siguiente paso' : 'Next step'}>
+            {source.thesis.publicationUrl && (
+              <a className={nextLinkClass} href={source.thesis.publicationUrl} target="_blank" rel="noopener noreferrer">
+                {locale === 'es' ? 'Leer publicación ECCI →' : 'Read ECCI Publication →'}
+              </a>
+            )}
+            <Link className={nextLinkClass} to={`${localePrefix(locale)}/#contact`}>
+              {locale === 'es' ? 'Contactar →' : 'Get in touch →'}
+            </Link>
+          </nav>
         </article>
       </main>
       <style>{scaffoldSpacing}</style>

@@ -51,7 +51,7 @@ export default function ThesisSection() {
       {/* Institution */}
       <p style={{
         fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-        color: 'rgba(255,255,255,0.46)', marginBottom: '24px',
+        color: 'rgba(255,255,255,0.5)', marginBottom: '24px',
       }}>
         {t(thesis.institution, locale)}
       </p>
@@ -68,7 +68,7 @@ export default function ThesisSection() {
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
         <span style={{
           fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-          color: 'rgba(255,255,255,0.3)', textTransform: 'uppercase', letterSpacing: '0.08em',
+          color: 'rgba(255,255,255,0.5)', textTransform: 'uppercase', letterSpacing: '0.08em',
         }}>
           {locale === 'es' ? 'Adoptado por' : 'Adopted by'}
         </span>
@@ -89,7 +89,7 @@ export default function ThesisSection() {
         {thesis.stack.map(tag => (
           <span key={tag} translate="no" style={{
             fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-            color: 'rgba(255,255,255,0.46)',
+            color: 'rgba(255,255,255,0.5)',
             border: '1px solid rgba(255,255,255,0.08)',
             borderRadius: '999px', padding: '3px 10px',
           }}>
@@ -102,7 +102,9 @@ export default function ThesisSection() {
           <Link
             to={`${localePrefix(locale)}/case-studies/live-captions-thesis`}
             style={{
-              display: 'inline-block',
+              display: 'inline-flex',
+              alignItems: 'center',
+              minHeight: '44px',
               fontSize: '13px',
               fontFamily: 'ui-monospace, monospace',
               color: '#22c55e',
@@ -117,7 +119,9 @@ export default function ThesisSection() {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                display: 'inline-block',
+                display: 'inline-flex',
+                alignItems: 'center',
+                minHeight: '44px',
                 fontSize: '13px',
                 fontFamily: 'ui-monospace, monospace',
                 color: '#22c55e',
@@ -133,7 +137,9 @@ export default function ThesisSection() {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                display: 'inline-block',
+                display: 'inline-flex',
+                alignItems: 'center',
+                minHeight: '44px',
                 fontSize: '13px',
                 fontFamily: 'ui-monospace, monospace',
                 color: '#22c55e',

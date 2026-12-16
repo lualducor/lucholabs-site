@@ -67,16 +67,16 @@ export function NowPage() {
       <main className="min-h-screen overflow-hidden bg-[#0a0a0a] px-6 pb-24 pt-36 text-white">
         <div className="relative mx-auto max-w-5xl">
           <header className="max-w-3xl border-b border-white/10 pb-12">
-            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/45">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
               {copy.label}
             </p>
             <h1 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">
               {copy.title}
             </h1>
-            <p className="mt-7 text-lg leading-8 text-white/55">
+            <p className="mt-7 text-lg leading-8 text-white/60">
               {description}
             </p>
-            <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/[0.46]">
+            <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/50">
               {copy.updated} · {nowContent.updated}
             </p>
           </header>
@@ -87,8 +87,7 @@ export function NowPage() {
               className="rounded-3xl border border-white/10 bg-white/[0.025] p-7"
             >
               <h2
-                className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/45"
-                data-reveal
+                className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50"
                 id="now-focus"
               >
                 {copy.focus}
@@ -96,7 +95,7 @@ export function NowPage() {
               <ul className="mt-7 divide-y divide-white/10">
                 {nowContent.focus.map((item, index) => (
                   <li className="flex gap-4 py-5 first:pt-0 last:pb-0" key={t(item, locale)}>
-                    <span className="font-mono text-[10px] text-white/20">
+                    <span className="font-mono text-[10px] text-white/50">
                       {String(index + 1).padStart(2, '0')}
                     </span>
                     <span className="text-sm leading-7 text-white/65">{t(item, locale)}</span>
@@ -111,8 +110,7 @@ export function NowPage() {
               className="rounded-3xl border border-white/10 bg-white/[0.025] p-7"
             >
               <h2
-                className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/[0.46]"
-                data-reveal
+                className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50"
                 id="now-next"
               >
                 {copy.next}
@@ -120,10 +118,10 @@ export function NowPage() {
               <ul className="mt-7 divide-y divide-white/10">
                 {nowContent.next.map((item, index) => (
                   <li className="flex gap-4 py-5 first:pt-0 last:pb-0" key={t(item, locale)}>
-                    <span className="font-mono text-[10px] text-white/20">
+                    <span className="font-mono text-[10px] text-white/50">
                       {String(index + 1).padStart(2, '0')}
                     </span>
-                    <span className="text-sm leading-7 text-white/55">{t(item, locale)}</span>
+                    <span className="text-sm leading-7 text-white/60">{t(item, locale)}</span>
                   </li>
                 ))}
               </ul>

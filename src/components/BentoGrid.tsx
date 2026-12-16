@@ -6,7 +6,8 @@ import IdentityCard from './bento/IdentityCard'
 import ProjectCard from './bento/ProjectCard'
 import SignalsCard from './bento/SignalsCard'
 
-const projectSlugs = ['cameiando', 'whatsapp-assistant', 'superfarm']
+// cameIAndo is the Featured build card; the small cards show the next projects.
+const projectSlugs = ['whatsapp-assistant', 'superfarm']
 
 export default function BentoGrid() {
   const locale = useLocale()
@@ -72,8 +73,10 @@ export default function BentoGrid() {
           background: #22c55e;
         }
         .bento-link {
-          display: inline-block;
-          margin-top: 18px;
+          display: inline-flex;
+          align-items: center;
+          min-height: 44px;
+          margin-top: 8px;
           color: #22c55e;
           font-family: ui-monospace, 'SF Mono', 'Fira Code', monospace;
           font-size: 13px;
@@ -81,12 +84,6 @@ export default function BentoGrid() {
         }
         .bento-link::after {
           content: " ↗";
-        }
-        .bento-link:focus-visible,
-        .bento-btn:focus-visible,
-        .bento-event:focus-visible {
-          outline: 1px solid #22c55e;
-          outline-offset: 4px;
         }
 
         .bento-hero {
@@ -113,7 +110,7 @@ export default function BentoGrid() {
         .bento-sub {
           max-width: 48ch;
           margin-top: 16px;
-          color: rgba(255,255,255,0.5);
+          color: rgba(255,255,255,0.6);
           font-size: 16px;
           line-height: 1.6;
         }
@@ -125,6 +122,9 @@ export default function BentoGrid() {
           padding-top: 32px;
         }
         .bento-btn {
+          display: inline-flex;
+          align-items: center;
+          min-height: 44px;
           border: 1px solid #22c55e;
           padding: 12px 22px;
           color: #22c55e;
@@ -188,6 +188,7 @@ export default function BentoGrid() {
 
         .bento-featured {
           grid-column: 1 / span 7;
+          align-self: start;
         }
         .bento-featured h2 {
           max-width: 26ch;
@@ -198,7 +199,7 @@ export default function BentoGrid() {
         .bento-featured p {
           max-width: 54ch;
           margin-top: 12px;
-          color: rgba(255,255,255,0.5);
+          color: rgba(255,255,255,0.6);
           font-size: 15px;
           line-height: 1.6;
         }
@@ -234,6 +235,11 @@ export default function BentoGrid() {
           line-height: 1.45;
           text-decoration: none;
         }
+        a.bento-event {
+          display: inline-flex;
+          align-items: center;
+          min-height: 44px;
+        }
         a.bento-event:hover {
           color: #22c55e;
         }
@@ -261,7 +267,7 @@ export default function BentoGrid() {
         }
 
         .bento-project {
-          grid-column: span 4;
+          grid-column: span 6;
         }
         .bento-project h3 {
           font-size: 16px;
@@ -269,7 +275,7 @@ export default function BentoGrid() {
         }
         .bento-project p {
           margin-top: 8px;
-          color: rgba(255,255,255,0.5);
+          color: rgba(255,255,255,0.6);
           font-size: 14px;
           line-height: 1.55;
         }

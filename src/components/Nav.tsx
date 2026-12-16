@@ -59,7 +59,6 @@ export default function Nav() {
   const navChromeColor = scrolled ? 'rgba(10, 10, 10, 0.85)' : 'transparent'
   const navBorderColor = scrolled ? '1px solid rgba(255,255,255,0.05)' : '1px solid transparent'
   const anchorLinks = [
-    { label: locale === 'es' ? 'Habilidades' : 'Skills', href: '#skills' },
     { label: locale === 'es' ? 'Charlas' : 'Speaking', href: '#speaking' },
     { label: locale === 'es' ? 'Experiencia' : 'Experience', href: '#experience' },
     { label: locale === 'es' ? 'Proyectos' : 'Projects', href: '#projects' },
@@ -108,7 +107,7 @@ export default function Nav() {
                 fontSize: '16px',
                 lineHeight: '24px',
                 fontFamily: 'ui-monospace, monospace',
-                color: 'rgba(255,255,255,0.2)',
+                color: 'rgba(255,255,255,0.6)',
                 padding: '10px 16px',
                 border: '1px solid rgba(255,255,255,0.05)',
                 borderRadius: '999px',
@@ -123,6 +122,9 @@ export default function Nav() {
             viewTransition
             to={homeRoute}
             style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              minHeight: '44px',
               fontFamily: 'ui-monospace, monospace',
               fontSize: '14px',
               fontWeight: 500,
@@ -138,11 +140,10 @@ export default function Nav() {
           <LocaleToggle />
         </div>
 
-        {/* Single row, horizontal scroll on narrow screens — must never wrap (w4 audit #2).
-            margin auto on the inner row keeps both edges reachable when it overflows. */}
+        {/* Wraps to a second row on narrow screens so no pill is cut (taste review #3). */}
         {showAnchorSubnav && (
-          <div style={{ display: 'flex', width: '100%', overflowX: 'auto', scrollbarWidth: 'none' }}>
-            <div style={{ display: 'flex', flexWrap: 'nowrap', gap: '10px', margin: '0 auto' }}>
+          <div style={{ display: 'flex', width: '100%' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px', margin: '0 auto' }}>
               {anchorLinks.map(link => (
                 <a
                   key={link.href}

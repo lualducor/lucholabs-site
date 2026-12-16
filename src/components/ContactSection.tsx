@@ -1,4 +1,4 @@
-import { contact, contactMeta, identity } from '../data/resume'
+import { contact, contactMeta, hireHref, identity, speakHref } from '../data/resume'
 import { track } from '../lib/analytics'
 import { getLocaleFromPath, t } from '../lib/locale'
 import { useLocation } from 'react-router-dom'
@@ -16,7 +16,7 @@ const cardBase = {
 const labelStyle = {
   fontFamily: 'ui-monospace, monospace',
   fontSize: '11px',
-  color: 'rgba(255,255,255,0.25)',
+  color: 'rgba(255,255,255,0.5)',
   textTransform: 'uppercase' as const,
   letterSpacing: '0.08em',
   marginBottom: '12px',
@@ -34,7 +34,7 @@ const headlineStyle = {
 
 const bodyStyle = {
   fontSize: '13px',
-  color: 'rgba(255,255,255,0.46)',
+  color: 'rgba(255,255,255,0.6)',
   lineHeight: 1.6,
   margin: 0,
 }
@@ -42,9 +42,6 @@ const bodyStyle = {
 export default function ContactSection() {
   const { pathname } = useLocation()
   const locale = pathname === '/es' ? 'es' : getLocaleFromPath(pathname)
-  const emailHref = contact.find(item => item.href.startsWith('mailto:'))?.href ?? 'mailto:lualducor@gmail.com'
-  const hireHref = `${emailHref}${emailHref.includes('?') ? '&' : '?'}subject=${encodeURIComponent('Hiring inquiry from lucholabs.dev')}`
-  const speakHref = `${emailHref}${emailHref.includes('?') ? '&' : '?'}subject=${encodeURIComponent('Speaking inquiry from lucholabs.dev')}`
   const notForLine = t(contactMeta.notForLine, locale)
 
   return (
@@ -90,7 +87,7 @@ export default function ContactSection() {
                 }}
               >
                 <span style={{ flexGrow: 1 }}>{item.label}</span>
-                <span style={{ color: 'rgba(255,255,255,0.2)', fontSize: '12px' }}>↗</span>
+                <span style={{ color: 'rgba(255,255,255,0.5)', fontSize: '12px' }}>↗</span>
               </a>
             ))}
           </div>
@@ -109,6 +106,7 @@ export default function ContactSection() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 alignSelf: 'flex-start',
+                minHeight: '44px',
                 marginTop: '14px',
                 fontSize: '12px',
                 fontFamily: 'ui-monospace, monospace',
@@ -128,6 +126,7 @@ export default function ContactSection() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 alignSelf: 'flex-start',
+                minHeight: '44px',
                 marginTop: '14px',
                 fontSize: '12px',
                 fontFamily: 'ui-monospace, monospace',
@@ -146,6 +145,7 @@ export default function ContactSection() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 alignSelf: 'flex-start',
+                minHeight: '44px',
                 marginTop: '14px',
                 fontSize: '12px',
                 fontFamily: 'ui-monospace, monospace',
@@ -170,6 +170,7 @@ export default function ContactSection() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 alignSelf: 'flex-start',
+                minHeight: '44px',
                 marginTop: '14px',
                 fontSize: '12px',
                 fontFamily: 'ui-monospace, monospace',
@@ -187,7 +188,7 @@ export default function ContactSection() {
           {notForLine && (
             <p style={{
               fontSize: '12px',
-              color: 'rgba(255,255,255,0.26)',
+              color: 'rgba(255,255,255,0.6)',
               lineHeight: 1.6,
               padding: '0 4px',
               margin: 0,
@@ -200,7 +201,7 @@ export default function ContactSection() {
           {contactMeta.freelanceLine && (
             <p style={{
               fontSize: '12px',
-              color: 'rgba(255,255,255,0.3)',
+              color: 'rgba(255,255,255,0.5)',
               lineHeight: 1.6,
               padding: '0 4px',
               margin: 0,
@@ -216,7 +217,7 @@ export default function ContactSection() {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                display: 'inline-block',
+                display: 'inline-flex', alignItems: 'center', minHeight: '44px',
                 fontSize: '13px', fontFamily: 'ui-monospace, monospace',
                 color: '#22c55e', textDecoration: 'none',
                 padding: '8px 16px',

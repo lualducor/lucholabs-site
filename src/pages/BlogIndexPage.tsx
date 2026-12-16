@@ -26,7 +26,7 @@ export function BlogIndexPage() {
               fontSize: '11px',
               letterSpacing: '0.08em',
               textTransform: 'uppercase',
-              color: 'rgba(255,255,255,0.38)',
+              color: 'rgba(255,255,255,0.5)',
               margin: 0,
             }}
           >
@@ -67,7 +67,7 @@ export function BlogIndexPage() {
                   fontSize: '11px',
                   letterSpacing: '0.08em',
                   textTransform: 'uppercase',
-                  color: 'rgba(255,255,255,0.38)',
+                  color: 'rgba(255,255,255,0.5)',
                   margin: 0,
                 }}
               >

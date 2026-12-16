@@ -24,38 +24,6 @@
 }
 @keyframes card-appear { from { opacity: 0; } to { opacity: 1; } }
 
-/* Scroll-driven section reveals (CSS path).
-   .card is excluded — bento cards already run the first-paint stagger above. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    [data-reveal]:not(.card) {
-      opacity: 0;
-      transform: translateY(12px);
-      animation: reveal-rise 400ms ease-out forwards;
-      animation-timeline: view(block);
-      animation-range: entry 0% entry 30%;
-    }
-  }
-}
-@keyframes reveal-rise { to { opacity: 1; transform: none; } }
-
-/* IO fallback (JS toggles .is-visible) — only hides content once JS has
-   tagged <html class="js">, so no-JS / SSR-only renders stay visible.
-   Skipped when the CSS scroll-timeline path above is active. */
-@supports not (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    html.js [data-reveal]:not(.card):not(.is-visible) {
-      opacity: 0;
-      transform: translateY(12px);
-      transition: opacity 400ms ease-out, transform 400ms ease-out;
-    }
-  }
-}
-[data-reveal].is-visible {
-  opacity: 1;
-  transform: none;
-}
-
 /* Reduced-motion kill-switch — MUST be last rule */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

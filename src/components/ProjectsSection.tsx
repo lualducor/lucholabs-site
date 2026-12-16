@@ -41,7 +41,7 @@ export default function ProjectsSection() {
                   <p style={{
                     fontFamily: 'ui-monospace, monospace',
                     fontSize: '11px',
-                    color: 'rgba(255,255,255,0.32)',
+                    color: 'rgba(255,255,255,0.5)',
                     textTransform: 'uppercase',
                     letterSpacing: '0.08em',
                     margin: 0,
@@ -69,7 +69,7 @@ export default function ProjectsSection() {
                 {t(heroProject.cvTagline, locale)}
               </p>
 
-              <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.42)', lineHeight: 1.75, margin: 0, maxWidth: '72ch' }}>
+              <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.6)', lineHeight: 1.75, margin: 0, maxWidth: '72ch' }}>
                 {t(heroProject.cvDescription, locale)}
               </p>
 
@@ -83,7 +83,7 @@ export default function ProjectsSection() {
                     padding: '2px 8px',
                     borderRadius: '4px',
                     border: '1px solid rgba(255,255,255,0.08)',
-                    color: 'rgba(255,255,255,0.46)',
+                    color: 'rgba(255,255,255,0.5)',
                   }}>
                     {tag}
                   </span>
@@ -98,7 +98,7 @@ export default function ProjectsSection() {
             <h3 style={{
               fontFamily: 'ui-monospace, monospace',
               fontSize: '11px',
-              color: 'rgba(255,255,255,0.32)',
+              color: 'rgba(255,255,255,0.5)',
               textTransform: 'uppercase',
               letterSpacing: '0.08em',
               fontWeight: 'normal',
@@ -144,7 +144,7 @@ export default function ProjectsSection() {
                       </span>
                     </div>
 
-                    <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.48)', lineHeight: 1.6, margin: 0 }}>
+                    <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.6)', lineHeight: 1.6, margin: 0 }}>
                       {t(project.cvTagline, locale)}
                     </p>
                   </article>

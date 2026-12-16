@@ -13,7 +13,7 @@ interface Props {
 export default function StatCard({ label, sub, subColor, category, pulse }: Props) {
   const locale = getLocaleFromPath(useLocation().pathname)
   return (
-    <div data-reveal style={{ ...card, justifyContent: 'center', gap: '6px', position: 'relative' }}>
+    <div style={{ ...card, justifyContent: 'center', gap: '6px', position: 'relative' }}>
       {pulse && (
         <div className="pulse-dot" style={{
           position: 'absolute', top: '16px', right: '16px',

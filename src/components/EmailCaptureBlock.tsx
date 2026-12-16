@@ -86,7 +86,7 @@ export default function EmailCaptureBlock({
       </div>
 
       {status === 'success' ? (
-        <div aria-live="polite">
+        <div role="status">
           <p style={{
             fontSize: '14px',
             color: 'rgba(255,255,255,0.6)',
@@ -108,11 +108,23 @@ export default function EmailCaptureBlock({
             }}
             onSubmit={handleSubmit}
           >
+            <label
+              htmlFor={`email-capture-${variant}`}
+              style={{
+                flexBasis: '100%',
+                fontFamily: 'ui-monospace, monospace',
+                fontSize: '12px',
+                color: 'rgba(255,255,255,0.6)',
+              }}
+            >
+              {locale === 'es' ? 'Correo electrónico' : 'Email address'}
+            </label>
             <input
+              id={`email-capture-${variant}`}
               type="email"
               name="email"
               required
-              aria-label={locale === 'es' ? 'Correo electrónico' : 'Email address'}
+              autoComplete="email"
               placeholder="you@company.com"
               value={email}
               onChange={event => setEmail(event.target.value)}

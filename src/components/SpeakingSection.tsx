@@ -47,6 +47,9 @@ export default function SpeakingSection() {
                   <img
                     src={talk.photo}
                     alt={`${talk.event} · ${talk.location} · ${talk.date}`}
+                    width={716}
+                    height={538}
+                    loading="lazy"
                     style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                   />
                 </div>
@@ -65,7 +68,7 @@ export default function SpeakingSection() {
                   )}
                   <span style={{
                     fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-                    color: pulsing ? 'rgba(34,197,94,0.9)' : 'rgba(255,255,255,0.4)',
+                    color: pulsing ? 'rgba(34,197,94,0.9)' : 'rgba(255,255,255,0.5)',
                     backgroundColor: pulsing ? 'rgba(34,197,94,0.08)' : 'rgba(255,255,255,0.04)',
                     border: `1px solid ${pulsing ? 'rgba(34,197,94,0.25)' : 'rgba(255,255,255,0.08)'}`,
                     borderRadius: '999px', padding: '3px 10px',
@@ -84,7 +87,7 @@ export default function SpeakingSection() {
                         {...(talk.recapUrl.startsWith('http')
                           ? { target: '_blank', rel: 'noopener noreferrer' }
                           : {})}
-                        style={{ color: 'inherit', textDecoration: 'none' }}
+                        style={{ color: 'inherit', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', minHeight: '44px' }}
                         className="speaking-link"
                       >
                         {talk.event} ↗
@@ -95,7 +98,7 @@ export default function SpeakingSection() {
                   </p>
                   <p style={{
                     fontFamily: 'ui-monospace, monospace', fontSize: '11px',
-                    color: 'rgba(255,255,255,0.46)', margin: 0,
+                    color: 'rgba(255,255,255,0.5)', margin: 0,
                   }}>
                     {talk.location} · {talk.date}
                   </p>

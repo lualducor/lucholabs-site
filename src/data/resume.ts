@@ -91,3 +91,9 @@ export const seo: SeoMap = content.seo
 export const metrics: MetricsContent = content.metrics
 
 export type { TalkResource, TalkGalleryItem }
+
+const emailHref = contact.find(item => item.href.startsWith('mailto:'))?.href ?? 'mailto:lualducor@gmail.com'
+const withSubject = (subject: string) => `${emailHref}${emailHref.includes('?') ? '&' : '?'}subject=${encodeURIComponent(subject)}`
+// Shared by the hero's main button and the contact section's "Hire →".
+export const hireHref = withSubject('Hiring inquiry from lucholabs.dev')
+export const speakHref = withSubject('Speaking inquiry from lucholabs.dev')

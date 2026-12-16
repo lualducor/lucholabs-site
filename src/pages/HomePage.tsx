@@ -35,6 +35,11 @@ export function HomePage() {
         <ContactSection />
       </main>
       <style>{`
+        /* The section pills wrap to two rows on phones, so the nav grows. */
+        @media (max-width: 520px) {
+          .home-shell main { padding-top: 200px !important; }
+          .home-shell [id] { scroll-margin-top: 200px !important; }
+        }
         @media (prefers-reduced-motion: reduce) {
           .home-shell,
           .home-shell *,

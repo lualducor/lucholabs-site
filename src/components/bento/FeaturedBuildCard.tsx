@@ -12,7 +12,7 @@ export default function FeaturedBuildCard({ locale }: FeaturedBuildCardProps) {
   if (!featured) return null
 
   return (
-    <section className="card bento-card bento-featured" data-reveal>
+    <section className="card bento-card bento-featured">
       <span className="bento-label">{isSpanish ? 'Proyecto destacado' : 'Featured build'}</span>
       <h2>{featured.name}</h2>
       <p>{t(featured.description, locale)}</p>
