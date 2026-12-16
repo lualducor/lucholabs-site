@@ -15,6 +15,7 @@ import { NowPage } from './pages/NowPage'
 import { UsesPage } from './pages/UsesPage'
 import { SiteFooter } from './components/SiteFooter'
 import { useRevealObserver } from './hooks/useRevealObserver'
+import { ssrBlogPostPage } from './lib/blog/ssrPage'
 import './styles/motion.css'
 
 const BlogPostPage = React.lazy(() =>
@@ -22,9 +23,10 @@ const BlogPostPage = React.lazy(() =>
 )
 
 function BlogPostRoute() {
+  const Page = ssrBlogPostPage.current ?? BlogPostPage
   return (
     <Suspense fallback={null}>
-      <BlogPostPage />
+      <Page />
     </Suspense>
   )
 }
