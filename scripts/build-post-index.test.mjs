@@ -11,17 +11,17 @@ describe('build-post-index', () => {
     expect(existsSync('src/lib/blog/posts.generated.json')).toBe(true)
   })
 
-  it('includes the hello-world post', () => {
+  it('includes the who-am-i post', () => {
     const data = JSON.parse(readFileSync('src/lib/blog/posts.generated.json', 'utf-8'))
-    const post = data.find(p => p.slug === 'hello-world')
+    const post = data.find(p => p.slug === 'who-am-i')
     expect(post).toBeDefined()
-    expect(post.frontmatter.title).toBe('Hello World')
-    expect(post.frontmatter.tags).toContain('meta')
+    expect(post.frontmatter.title).toMatch(/^Who am I/)
+    expect(post.frontmatter.tags).toContain('personal')
   })
 
   it('computes a reading time', () => {
     const data = JSON.parse(readFileSync('src/lib/blog/posts.generated.json', 'utf-8'))
-    const post = data.find(p => p.slug === 'hello-world')
+    const post = data.find(p => p.slug === 'who-am-i')
     expect(post.readingTime).toMatch(/min read$/)
   })
 

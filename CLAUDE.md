@@ -28,7 +28,8 @@ src/
     ContactSection.tsx       — Contact + availability
     bento/                   — Individual bento cards
   data/
-    resume.ts                — All content (identity, experience, projects, contact)
+    content.json             — All copy, English and Spanish (schema: content.schema.json)
+    resume.ts                — Typed loader over content.json
 public/
   photo.jpg                  — Profile headshot (hero.jpg)
   og-image.jpg               — 1200×630 social preview banner
@@ -41,22 +42,22 @@ scripts/
 
 ## Content updates
 
-All copy lives in `src/data/resume.ts`. Edit that file — no component changes needed
+All copy lives in `src/data/content.json`. Edit that file — no component changes needed
 for text, tags, experience entries, or project descriptions.
 
 ## Deploy Configuration (configured by /setup-deploy)
 - Platform: Vercel
-- Production URL: https://lucholabs-site.vercel.app
+- Production URL: https://lucholabs.dev
 - Deploy workflow: auto-deploy on push to main (GitHub integration active)
 - Merge method: merge
 - Project type: web app (static SPA with SSR pre-render)
-- Post-deploy health check: https://lucholabs-site.vercel.app
+- Post-deploy health check: https://lucholabs.dev
 
 ### Custom deploy hooks
 - Pre-merge: none
 - Deploy trigger: automatic on push to main
 - Deploy status: HTTP health check
-- Health check: https://lucholabs-site.vercel.app
+- Health check: https://lucholabs.dev
 
 ## graphify (workspace knowledge graph)
 

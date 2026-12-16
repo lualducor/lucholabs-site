@@ -10,7 +10,7 @@ Creating posts is a one-step workflow (see README "Adding a post"). Editing and 
 2. Tap the `.mdx` file for the post
 3. Tap the pencil icon (top-right of the file view)
 4. Make your changes — GitHub's editor has syntax highlighting and a Preview tab
-5. Scroll down → fill in the commit message (e.g. `blog: fix typo in hello-world`)
+5. Scroll down → fill in the commit message (e.g. `blog: fix typo in who-am-i`)
 6. Tap **Commit changes** → **Commit directly to the main branch** → confirm
 
 Vercel deploys in ~1-2 minutes.

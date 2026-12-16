@@ -1,6 +1,10 @@
 PENDING STEPS FOR BLOG — lucholabs.dev
 =======================================
-Last updated: 2026-05-22
+Last updated: 2026-12-16
+
+Done 2026-12-16: first post published (/blog/who-am-i); full build, prerender,
+share image, mobile and desktop checks passed. Spanish draft: content/posts/quien-soy.mdx
+(draft: true). Posts are single-language; a published Spanish post shows as its own entry.
 
 
 ------------------------------------------
@@ -43,7 +47,7 @@ VERIFICATION TO RUN BEFORE FIRST REAL POST
 
 4. Dev server visual check
    Run: npm run dev
-   Open: http://localhost:5173/blog/hello-world
+   Open: http://localhost:5173/blog/who-am-i
    Verify:
    - 2px progress bar appears at top and fills as you scroll
    - Code blocks show a Copy button (flashes "Copied" on click)

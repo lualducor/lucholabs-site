@@ -39,7 +39,7 @@ src/
     blog/                 Blog-specific UI
     bento/                Homepage bento grid
   lib/blog/               Post types, runtime loader, generated manifest
-  data/resume.ts          Single source of truth for homepage content
+  data/content.json       Single source of truth for site copy (resume.ts loads it)
 content/posts/            MDX blog posts with frontmatter
 scripts/
   prerender.mjs           Per-route SSR -> static HTML emitter
