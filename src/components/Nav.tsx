@@ -55,7 +55,7 @@ export default function Nav() {
   const locale = useLocale()
   const isSpanishRoute = pathname === '/es' || pathname.startsWith('/es/')
   const homeRoute = isSpanishRoute ? '/es/' : '/'
-  const showAnchorSubnav = pathname === '/' || pathname === '/es/'
+  const showAnchorSubnav = pathname === '/' || pathname === '/es' || pathname === '/es/'
   const navChromeColor = scrolled ? 'rgba(10, 10, 10, 0.85)' : 'transparent'
   const navBorderColor = scrolled ? '1px solid rgba(255,255,255,0.05)' : '1px solid transparent'
   const anchorLinks = [
